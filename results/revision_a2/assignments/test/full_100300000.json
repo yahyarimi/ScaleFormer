@@ -1,0 +1,146 @@
+{
+  "payload": {
+    "schema": "scaleformer_multimask_assignment_v1",
+    "protocol_sha256": "15117C3C1DABF3BF93F0F589349A21E0C2D3A87AB6AF32703327448C403216E9",
+    "evaluator_sha256": "D95E8AD84503A4DA266F4D891C614AFB6D6C9B36EF32426083327D700AE83F17",
+    "runtime": {
+      "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "torch": "2.10.0+cu130",
+      "tensorflow": "2.21.0",
+      "cuda": "13.0",
+      "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "cudnn": 91200,
+      "device_capability": [
+        8,
+        6
+      ],
+      "batch_size": 8,
+      "learned_precision": "cuda_fp16_autocast",
+      "interpolation_precision": "float32"
+    },
+    "split": "test",
+    "run": "0057",
+    "mode": "full",
+    "base_seed": 100300000,
+    "num_samples": 5001,
+    "mask_sha256": "1EEDA2AC2B1EE950457370CB406A9DE231C958DFAB9FC733B8DD0D2793259D8D",
+    "observed_subcarriers": 51,
+    "status": "PASS",
+    "rows": [
+      {
+        "method": "interpolation",
+        "training_seed": null,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -25.630924100615392,
+        "full_numerator": 5877633.572559612,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -25.409428903044038,
+        "missing_numerator": 5877633.572559612,
+        "missing_denominator": 2042421614.2103462
+      },
+      {
+        "method": "cnn",
+        "training_seed": 7,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -26.236357138407456,
+        "full_numerator": 5112804.699388623,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -26.014861940836106,
+        "missing_numerator": 5112804.699388623,
+        "missing_denominator": 2042421614.2103462
+      },
+      {
+        "method": "cnn",
+        "training_seed": 42,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -26.164986163599963,
+        "full_numerator": 5197521.580126048,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -25.943490966028612,
+        "missing_numerator": 5197521.580126048,
+        "missing_denominator": 2042421614.2103462
+      },
+      {
+        "method": "cnn",
+        "training_seed": 123,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -26.14052210160255,
+        "full_numerator": 5226882.1402041,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -25.9190269040312,
+        "missing_numerator": 5226882.1402041,
+        "missing_denominator": 2042421614.2103462
+      },
+      {
+        "method": "transformer",
+        "training_seed": 7,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -28.717952347225342,
+        "full_numerator": 2887351.670568725,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -28.496457149653992,
+        "missing_numerator": 2887351.670568725,
+        "missing_denominator": 2042421614.2103462
+      },
+      {
+        "method": "transformer",
+        "training_seed": 42,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -28.655026684127463,
+        "full_numerator": 2929491.5466684788,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -28.43353148655611,
+        "missing_numerator": 2929491.5466684788,
+        "missing_denominator": 2042421614.2103462
+      },
+      {
+        "method": "transformer",
+        "training_seed": 123,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -28.62405289439092,
+        "full_numerator": 2950459.2997472673,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -28.402557696819567,
+        "missing_numerator": 2950459.2997472673,
+        "missing_denominator": 2042421614.2103462
+      },
+      {
+        "method": "scaleformer",
+        "training_seed": 7,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -30.328604443078056,
+        "full_numerator": 1992665.828239991,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -30.107109245506702,
+        "missing_numerator": 1992665.828239991,
+        "missing_denominator": 2042421614.2103462
+      },
+      {
+        "method": "scaleformer",
+        "training_seed": 42,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -30.374935650101584,
+        "full_numerator": 1971520.7510114326,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -30.15344045253023,
+        "missing_numerator": 1971520.7510114326,
+        "missing_denominator": 2042421614.2103462
+      },
+      {
+        "method": "scaleformer",
+        "training_seed": 123,
+        "max_observed_error": 0.0,
+        "full_nmse_db": -30.45677220034509,
+        "full_numerator": 1934718.1127589142,
+        "full_denominator": 2149289502.6696086,
+        "missing_nmse_db": -30.235277002773735,
+        "missing_numerator": 1934718.1127589142,
+        "missing_denominator": 2042421614.2103462
+      }
+    ],
+    "elapsed_seconds": 143.84387660000357,
+    "peak_gpu_allocated_bytes": 273306624
+  },
+  "payload_sha256": "DFC3BC60CDC4799FF2EC08D93982EA63174CA9156D20E62FBF60D1F2A7868E75"
+}
