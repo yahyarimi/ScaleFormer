@@ -1,0 +1,305 @@
+{
+    "experiment_id": "SCALEFORMER_REVISION_A2_MULTIMASK_V1",
+    "baseline_git_commit": "d5d473b4985f4a5fe07bdb1be6cffbd65289da11",
+    "status": "FROZEN_BEFORE_ADDITIONAL_EVALUATION",
+    "objective": "Measure sensitivity of frozen reconstruction models to alternative deterministic per-sample random frequency-mask assignments.",
+    "dataset": {
+        "name": "DICHASUS-005x",
+        "training_runs": [
+            "0053",
+            "0054",
+            "0055"
+        ],
+        "validation_run": "0056",
+        "validation_samples": 5220,
+        "final_test_run": "0057",
+        "final_test_samples": 5001,
+        "num_antennas": 32,
+        "num_subcarriers": 1024,
+        "files": [
+            {
+                "path": "data/dichasus_005x/dichasus-0056.tfrecords",
+                "bytes": 1370792880,
+                "sha256": "52DE6606E3009E63BD478BD0B056B1D73488B14D639F470677AFCA1C6B40BE0C"
+            },
+            {
+                "path": "data/dichasus_005x/dichasus-0057.tfrecords",
+                "bytes": 1313282604,
+                "sha256": "F5BA93789BA152AF9F88AD0A8835743B8C853D1B7F45D202AF1B94AC2A4A2B02"
+            }
+        ]
+    },
+    "mask_protocol": {
+        "pattern": "random",
+        "requested_density": 0.05,
+        "observed_subcarriers": 51,
+        "actual_density": 0.0498046875,
+        "frequency_shared_across_antennas": true,
+        "sample_seed_rule": "base_seed + sample_index",
+        "primary_reproduction_base_seed": 42,
+        "additional_base_seeds": [
+            100100000,
+            100200000,
+            100300000,
+            100400000,
+            100500000,
+            100600000,
+            100700000,
+            100800000,
+            100900000,
+            101000000,
+            101100000,
+            101200000,
+            101300000,
+            101400000,
+            101500000,
+            101600000,
+            101700000,
+            101800000,
+            101900000,
+            102000000
+        ],
+        "exclude_primary_seed_from_robustness_statistics": true,
+        "same_assignments_across_methods": true,
+        "shuffle_buffer": 0
+    },
+    "models": {
+        "methods": [
+            "Linear interpolation",
+            "Residual Frequency CNN",
+            "Full-Attention Transformer",
+            "SCALE-Former"
+        ],
+        "training_seeds": [
+            7,
+            42,
+            123
+        ],
+        "expected_parameters": {
+            "cnn": 60160,
+            "transformer": 108928,
+            "scaleformer": 100034
+        },
+        "checkpoints": [
+            {
+                "path": "checkpoints/cnn_seed7_best.pt",
+                "bytes": 753821,
+                "sha256": "5F546CACCE72FA4A6260E7D13ECD811C77709CEDA55022129C63A0CC9D4E210C"
+            },
+            {
+                "path": "checkpoints/frequency_transformer_seed7_bs4_best.pt",
+                "bytes": 1364005,
+                "sha256": "0FFFB5E90354C50D7820C2749C17E0404124C3A959C9F0C3386629A783B4323B"
+            },
+            {
+                "path": "checkpoints/scaleformer_seed7_bs4_best.pt",
+                "bytes": 1304241,
+                "sha256": "D90FA45C6AF8863F625D7274F55D641B8BF9644E2AC8B82FE7A4F9A4409BCF6D"
+            },
+            {
+                "path": "checkpoints/cnn_seed42_best.pt",
+                "bytes": 753927,
+                "sha256": "6884A725A73029C87EE3CF9663648BDA30D3C885921B29BDFA7ECDAF22671872"
+            },
+            {
+                "path": "checkpoints/frequency_transformer_seed42_bs4_best.pt",
+                "bytes": 1364179,
+                "sha256": "E2ED32BEAAB968A0641D55020DA8C942238AEA6E247F3A984DB6644A9DE1DD2E"
+            },
+            {
+                "path": "checkpoints/scaleformer_seed42_bs4_best.pt",
+                "bytes": 1304567,
+                "sha256": "679F54B769BA617EC4D5FC253639C9C863AC08FD9582E4E7860E04E26CA0BE92"
+            },
+            {
+                "path": "checkpoints/cnn_seed123_best.pt",
+                "bytes": 754033,
+                "sha256": "94CCFA22950B6B2068EC5D85D1BB62AB7C691A070B4DE1B8757E97D6D6744415"
+            },
+            {
+                "path": "checkpoints/frequency_transformer_seed123_bs4_best.pt",
+                "bytes": 1364353,
+                "sha256": "E26E0F8AD0BBB99F11FACE5F032E39D21D018D39F2B88A1D4C860329EA9E1A20"
+            },
+            {
+                "path": "checkpoints/scaleformer_seed123_bs4_best.pt",
+                "bytes": 1304893,
+                "sha256": "ECE472D53ADD4597F583700E2CD4366FD16DDDA0B397D3C6F0350738B6919611"
+            }
+        ]
+    },
+    "evaluation": {
+        "device": "cuda",
+        "batch_size": 8,
+        "num_workers": 0,
+        "learned_model_autocast": "float16",
+        "interpolation_precision": "float32",
+        "inference_mode": true,
+        "normalization": {
+            "path": "results/csv/training_normalization.json",
+            "bytes": 493,
+            "sha256": "B0CD7750F470D78B4BEBF86E0BB622E17809B17051BDD4346740B2788C14A9CA"
+        },
+        "metrics": [
+            "full_nmse_db",
+            "missing_nmse_db",
+            "max_observed_error"
+        ],
+        "primary_metric": "missing_nmse_db",
+        "maximum_observed_error": 1e-06,
+        "interpolation_reproduction_tolerance_db": 0.001,
+        "neural_reproduction_tolerance_db": 0.01,
+        "require_finite_outputs": true,
+        "require_exact_sample_count": true,
+        "require_sequential_sample_indices": true
+    },
+    "analysis_plan": {
+        "retain_every_training_seed_mask_seed_result": true,
+        "analyze_validation_and_test_separately": true,
+        "per_mask_statistic": "Mean NMSE in dB across three training seeds for each learned architecture",
+        "mask_uncertainty": "Sample SD across 20 mask-assignment means",
+        "training_seed_uncertainty": "Sample SD across the three training-seed means over mask assignments",
+        "paired_comparison": "Transformer minus SCALE-Former missing NMSE for each base-seed assignment",
+        "report_win_tie_loss_counts": true,
+        "report_best_and_worst_assignments": true,
+        "treat_60_crossed_results_as_independent": false,
+        "retain_negative_results": true
+    },
+    "restrictions": {
+        "retraining": false,
+        "fine_tuning": false,
+        "hyperparameter_tuning": false,
+        "selective_reporting": false,
+        "modify_original_results": false,
+        "modify_original_evaluators": false,
+        "overwrite_frozen_protocol": false
+    },
+    "execution": {
+        "incremental_result_saving": true,
+        "resume_completed_assignments": true,
+        "validate_resume_artifacts": true,
+        "recheck_fingerprints_before_evaluation": true,
+        "recheck_fingerprints_after_evaluation": true,
+        "original_seed_reproduction_required": true,
+        "gpu_smoke_test_required": true
+    },
+    "source_fingerprints": [
+        {
+            "path": "src/data/dichasus.py",
+            "bytes": 11649,
+            "sha256": "E756D8F3E9259635FE4C5CE49E392F91E0FAC44548A8D31023325BB1EAE12126"
+        },
+        {
+            "path": "src/data/masking.py",
+            "bytes": 5997,
+            "sha256": "C259C7CB088AAC75E3A0582B02EA791E26029ABF2A3DE0E85CC303591DACA9EF"
+        },
+        {
+            "path": "src/metrics/nmse.py",
+            "bytes": 6889,
+            "sha256": "D03803B3F0C9F64AD02161247BB23D352BCB6AB5278A8C146CE53DE666028D47"
+        },
+        {
+            "path": "src/models/interpolation.py",
+            "bytes": 6685,
+            "sha256": "BB88663933A0426ABDCFB86253C1A09373AA98AE1C5B5816F2F3F9190972DDCF"
+        },
+        {
+            "path": "src/models/cnn_baseline.py",
+            "bytes": 6765,
+            "sha256": "63A1523EC219B8171D4620AF9608D9AD09CA2492F772CF7F6112B6EA2C14B7AF"
+        },
+        {
+            "path": "src/models/frequency_transformer_baseline.py",
+            "bytes": 11533,
+            "sha256": "6472AA13D35396C6DEEF746DFCD48C3339A3DBCE511B3A4F785738F8F09E88B7"
+        },
+        {
+            "path": "src/models/scaleformer.py",
+            "bytes": 26097,
+            "sha256": "D1224897E9BBD773E84B518D1243149FBE260E1735A74787AC60AF5C82A39D68"
+        },
+        {
+            "path": "scripts/evaluate_final_test.py",
+            "bytes": 28094,
+            "sha256": "C8CC8CC9E82E8FEDB56DFB77173EDD9CA7B2647DD3B79102A3CC7F759EE270F3"
+        },
+        {
+            "path": "scripts/evaluate_frequency_transformer_test.py",
+            "bytes": 23908,
+            "sha256": "B37D73E7C3EAA42521B71CF05585FC97799ED5BBBA249BA9511C1C4AE013A5D6"
+        },
+        {
+            "path": "scripts/evaluate_scaleformer_robustness.py",
+            "bytes": 21103,
+            "sha256": "DD33EE652D46C7FE04B650A323A6A3910D9DFA854C2EF542DB76D35FACF7D671"
+        },
+        {
+            "path": "scripts/train_frequency_transformer.py",
+            "bytes": 19576,
+            "sha256": "FC1642F5690D9B841B300A659E813D2AECBEC3EAFD4F8ADE80DC44F46FF4BF19"
+        }
+    ],
+    "original_result_fingerprints": [
+        {
+            "path": "results/csv/final_test_0057_per_seed.csv",
+            "bytes": 510,
+            "sha256": "E045B42BBE7B4532622E8D7C1B63BE1B3C79FFF87C63F973DF8ED843B2BDEF4E"
+        },
+        {
+            "path": "results/csv/final_test_0057_summary.csv",
+            "bytes": 438,
+            "sha256": "DA3CC31594B85CC209B7F2611EBA5DCA55C91AEBDEA59A0BF8D67D255135CE42"
+        },
+        {
+            "path": "results/csv/final_test_0057_summary.json",
+            "bytes": 3228,
+            "sha256": "BDA62A75CF45980F5D5F110F216D5FE0C79E10FC44927FC73F5DEAA513FA0B02"
+        },
+        {
+            "path": "results/csv/frequency_transformer_final_test_0057_per_seed.csv",
+            "bytes": 195,
+            "sha256": "3DE5812E069AA6B4890DF57CB9E34156B771FDD6D70D1C60C837A1A27385E61C"
+        },
+        {
+            "path": "results/csv/frequency_transformer_final_test_0057_summary.csv",
+            "bytes": 442,
+            "sha256": "BA6287970A0EFBFE8A6D04EAEF31E0F7D4EF34818F6A2836B5C096BFE9A032E3"
+        },
+        {
+            "path": "results/csv/frequency_transformer_final_test_0057_summary.json",
+            "bytes": 2717,
+            "sha256": "D46D4D6C14643788BB6E103C6ED1568BA1088AA52EE7E419D462F6BD69E96416"
+        },
+        {
+            "path": "results/csv/cnn_validation_3seed.csv",
+            "bytes": 185,
+            "sha256": "C41D8F14890702F1F7C1AFDB08F0354F9DFD38688DDE292762D9E42ED13619AF"
+        },
+        {
+            "path": "results/csv/scaleformer_validation_3seed.csv",
+            "bytes": 185,
+            "sha256": "64EE0BFD0254C472086AFBAD82707CAF5C4A72150DD3D0CD464D7F0E9C922E72"
+        },
+        {
+            "path": "results/csv/frequency_transformer_validation_3seed.csv",
+            "bytes": 292,
+            "sha256": "3D5BF076791CCCC6A903A6CC6D8D3EA736BEB55A211788339480D91662B16929"
+        },
+        {
+            "path": "results/csv/validation_interpolation_sweep.csv",
+            "bytes": 3135,
+            "sha256": "FE4482A02E81369C0341AFC3DEB64C2282963DF0292FCF46F885E310550EEADB"
+        },
+        {
+            "path": "results/paper/primary_results.csv",
+            "bytes": 829,
+            "sha256": "421DA2CBCEF9D243645A9C079D06B0D36454A917ED76BCBC9B044E8985AE288E"
+        },
+        {
+            "path": "results/paper/master_results.json",
+            "bytes": 7244,
+            "sha256": "C5790F28FB633EE6A1425E414FCFF193F61C22A1059E78EEDAB067028991C4C2"
+        }
+    ]
+}
