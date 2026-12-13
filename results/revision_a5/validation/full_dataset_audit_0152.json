@@ -1,0 +1,65 @@
+{
+  "revision": "A5.4.1",
+  "status": "PASSED",
+  "dataset": "DICHASUS-015x",
+  "run": "0152",
+  "file": "data/dichasus_015x/dichasus-0152.tfrecords",
+  "file_bytes": 3544818872,
+  "file_sha256": "44719D15310BCCC9271788B22597D0AAEB15B7544587EC7CC9BA171F96850737",
+  "normalization_sha256": "B0CD7750F470D78B4BEBF86E0BB622E17809B17051BDD4346740B2788C14A9CA",
+  "original_protocol_sha256": "15117C3C1DABF3BF93F0F589349A21E0C2D3A87AB6AF32703327448C403216E9",
+  "adapter_sha256": "D880B5DB2ED3FE370C58009F68AFCC172553431A86B494616BDD7B6E51F683EC",
+  "audit_script_sha256": "92011F78360F6D06D57B23472D1BD3388C7713CCC0D43721207D71230730310D",
+  "raw_records": 13496,
+  "preprocessed_records": 13496,
+  "record_count_verified": true,
+  "raw_tensor_shape": [
+    32,
+    1024,
+    2
+  ],
+  "raw_tensor_dtype": "float32",
+  "values_per_component": 442236928,
+  "invalid_shape_records": 0,
+  "nonfinite_records": 0,
+  "zero_energy_records": 0,
+  "invalid_preprocessing_records": 0,
+  "observed_frequencies": 51,
+  "requested_density": 0.05,
+  "actual_density": 0.0498046875,
+  "mask_base_seed": 42,
+  "ordered_binary_mask_sha256": "7300C6D3EAACF673641FCE1707BC395A6834A7EC290A5DA0F75FA58D2C66E44D",
+  "raw_component_statistics": {
+    "real": {
+      "mean": 0.0037952466209383797,
+      "std": 2.5320194259618782,
+      "min": -14.890292167663574,
+      "max": 14.942890167236328,
+      "values": 442236928
+    },
+    "imag": {
+      "mean": 0.001281360757884441,
+      "std": 2.5336994660684113,
+      "min": -14.572967529296875,
+      "max": 15.39655876159668,
+      "values": 442236928
+    }
+  },
+  "raw_energy_statistics": {
+    "mean": 420438.7173526922,
+    "std": 212855.58348246414,
+    "min": 61105.19310818271,
+    "median": 385554.4388407033,
+    "max": 1621950.5781755068,
+    "p05": 156222.92296837902,
+    "p95": 832237.4958636784
+  },
+  "statistics_std_ddof": 0,
+  "statistics_for_descriptive_analysis_only": true,
+  "external_normalization_fitted": false,
+  "model_loaded": false,
+  "model_inference_performed": false,
+  "training_performed": false,
+  "tensorflow_version": "2.21.0",
+  "torch_version": "2.10.0+cu130"
+}
