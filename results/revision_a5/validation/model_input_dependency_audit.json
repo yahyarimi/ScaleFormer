@@ -1,0 +1,820 @@
+{
+  "revision": "A5.4.7.2",
+  "status": "STATIC_DEPENDENCY_AUDIT_PASSED",
+  "git_baseline": "bcca0c35c98d85f9b61b5255f60ed9ed3885103f",
+  "protected_baseline": "d1f5884",
+  "source_evidence_sha256": "7E22C1DCB161C378CD60C479182B86B18040A16943D8BD10D248E7516FC403B2",
+  "consolidated_campaign_sha256": "B0C57CDD142686933DD47909A79FFF5186917CD25FFF252A3056F25594A188DA",
+  "original_protocol_sha256": "15117C3C1DABF3BF93F0F589349A21E0C2D3A87AB6AF32703327448C403216E9",
+  "normalization_sha256": "B0CD7750F470D78B4BEBF86E0BB622E17809B17051BDD4346740B2788C14A9CA",
+  "audit_script_sha256": "2C3964FFCA8CE19C64F9C494DE7CBEA9CA55332BD7DA18716E15FD36A653AF53",
+  "verified_source_count": 32,
+  "verified_original_source_count": 29,
+  "source_fingerprints": {
+    "scripts/analyze_multimask.py": "4B30206D76B7887AE5DC0D144BEF1FF0DA3165A7E7BE76D325593628D7AEB269",
+    "scripts/audit_external_dataset.py": "92011F78360F6D06D57B23472D1BD3388C7713CCC0D43721207D71230730310D",
+    "scripts/compute_training_stats.py": "735EA2F64347D8185DA50B4E81CE1987BC2FB61ACB7E5F8B2B279C3518C58D15",
+    "scripts/evaluate_final_test.py": "C8CC8CC9E82E8FEDB56DFB77173EDD9CA7B2647DD3B79102A3CC7F759EE270F3",
+    "scripts/evaluate_frequency_transformer_test.py": "B37D73E7C3EAA42521B71CF05585FC97799ED5BBBA249BA9511C1C4AE013A5D6",
+    "scripts/evaluate_interpolation.py": "1DD89FCFC9547508F283393B4D2429AC1C76630AFD9EC5D1A8F2FA02BD8580A7",
+    "scripts/evaluate_multimask.py": "D95E8AD84503A4DA266F4D891C614AFB6D6C9B36EF32426083327D700AE83F17",
+    "scripts/evaluate_scaleformer_robustness.py": "DD33EE652D46C7FE04B650A323A6A3910D9DFA854C2EF542DB76D35FACF7D671",
+    "scripts/evaluate_scaleformer_scalability.py": "6F41E01D0D81DC750787CE546059904CA0DA89E026C93A950FB1F453E9818181",
+    "scripts/freeze_multimask_protocol.py": "4CCA6AD50F4C5AAE07EAFB2B238EA6FF92867BA44AB00508370270FF86AF8825",
+    "scripts/refine_multimask_figures.py": "90DB4E92D4CBE5F215F7C06EE3DF9BD1A894E1285AB2E613A110294C42617061",
+    "scripts/sweep_interpolation.py": "79A76A63B5E2638EE278DF55DD4A4A79FB1FBBA22A6A4FAE57C5564A0CB0C8E1",
+    "scripts/train_cnn.py": "429F2B7C4B63F016DD9FA17A98D9542CB21527153C0E1438B2494E7D8D0B38CC",
+    "scripts/train_frequency_transformer.py": "FC1642F5690D9B841B300A659E813D2AECBEC3EAFD4F8ADE80DC44F46FF4BF19",
+    "scripts/train_frequency_transformer1.py": "58DDBE67A52CD85A27E2DF410C9EF2E393953E2ACDAC8DBCF1B83B9F9EC94A3B",
+    "scripts/train_scaleformer.py": "A9E3F45C3A5C74780A5EC7242333A32E71146EDCFC36F0F91DC7D4DECDB245A4",
+    "scripts/train_scaleformer_ablation.py": "F2CDEB7DDE7571AB634CC7E3081B226453CEAE24931C2633F9AC4B4DB6FC956B",
+    "scripts/verify_external_adapter.py": "87544AC123E3EF3B530D6E9660FE2DB16BD02313A4C754318C9F6A01305A9727",
+    "src/__init__.py": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "src/data/__init__.py": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "src/data/dichasus.py": "E756D8F3E9259635FE4C5CE49E392F91E0FAC44548A8D31023325BB1EAE12126",
+    "src/data/dichasus_external.py": "D880B5DB2ED3FE370C58009F68AFCC172553431A86B494616BDD7B6E51F683EC",
+    "src/data/masking.py": "C259C7CB088AAC75E3A0582B02EA791E26029ABF2A3DE0E85CC303591DACA9EF",
+    "src/metrics/__init__.py": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "src/metrics/nmse.py": "D03803B3F0C9F64AD02161247BB23D352BCB6AB5278A8C146CE53DE666028D47",
+    "src/models/__init__.py": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "src/models/cnn_baseline.py": "63A1523EC219B8171D4620AF9608D9AD09CA2492F772CF7F6112B6EA2C14B7AF",
+    "src/models/frequency_transformer_baseline.py": "6472AA13D35396C6DEEF746DFCD48C3339A3DBCE511B3A4F785738F8F09E88B7",
+    "src/models/interpolation.py": "BB88663933A0426ABDCFB86253C1A09373AA98AE1C5B5816F2F3F9190972DDCF",
+    "src/models/scaleformer.py": "D1224897E9BBD773E84B518D1243149FBE260E1735A74787AC60AF5C82A39D68",
+    "src/training/__init__.py": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "src/utils/__init__.py": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  "verified_checkpoint_count": 9,
+  "checkpoint_fingerprints": [
+    {
+      "path": "checkpoints/cnn_seed7_best.pt",
+      "bytes": 753821,
+      "sha256": "5F546CACCE72FA4A6260E7D13ECD811C77709CEDA55022129C63A0CC9D4E210C"
+    },
+    {
+      "path": "checkpoints/frequency_transformer_seed7_bs4_best.pt",
+      "bytes": 1364005,
+      "sha256": "0FFFB5E90354C50D7820C2749C17E0404124C3A959C9F0C3386629A783B4323B"
+    },
+    {
+      "path": "checkpoints/scaleformer_seed7_bs4_best.pt",
+      "bytes": 1304241,
+      "sha256": "D90FA45C6AF8863F625D7274F55D641B8BF9644E2AC8B82FE7A4F9A4409BCF6D"
+    },
+    {
+      "path": "checkpoints/cnn_seed42_best.pt",
+      "bytes": 753927,
+      "sha256": "6884A725A73029C87EE3CF9663648BDA30D3C885921B29BDFA7ECDAF22671872"
+    },
+    {
+      "path": "checkpoints/frequency_transformer_seed42_bs4_best.pt",
+      "bytes": 1364179,
+      "sha256": "E2ED32BEAAB968A0641D55020DA8C942238AEA6E247F3A984DB6644A9DE1DD2E"
+    },
+    {
+      "path": "checkpoints/scaleformer_seed42_bs4_best.pt",
+      "bytes": 1304567,
+      "sha256": "679F54B769BA617EC4D5FC253639C9C863AC08FD9582E4E7860E04E26CA0BE92"
+    },
+    {
+      "path": "checkpoints/cnn_seed123_best.pt",
+      "bytes": 754033,
+      "sha256": "94CCFA22950B6B2068EC5D85D1BB62AB7C691A070B4DE1B8757E97D6D6744415"
+    },
+    {
+      "path": "checkpoints/frequency_transformer_seed123_bs4_best.pt",
+      "bytes": 1364353,
+      "sha256": "E26E0F8AD0BBB99F11FACE5F032E39D21D018D39F2B88A1D4C860329EA9E1A20"
+    },
+    {
+      "path": "checkpoints/scaleformer_seed123_bs4_best.pt",
+      "bytes": 1304893,
+      "sha256": "ECE472D53ADD4597F583700E2CD4366FD16DDDA0B397D3C6F0350738B6919611"
+    }
+  ],
+  "reviewed_batch_paths": {
+    "scripts/evaluate_final_test.py": {
+      "batch_accesses": [
+        [
+          458,
+          "observed"
+        ],
+        [
+          465,
+          "target"
+        ],
+        [
+          472,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          509,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          599,
+          "model(interpolated, mask)"
+        ],
+        [
+          686,
+          "model(interpolated, mask)"
+        ]
+      ]
+    },
+    "scripts/evaluate_frequency_transformer_test.py": {
+      "batch_accesses": [
+        [
+          446,
+          "observed"
+        ],
+        [
+          456,
+          "target"
+        ],
+        [
+          466,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          505,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          588,
+          "model(interpolated, mask)"
+        ]
+      ]
+    },
+    "scripts/evaluate_interpolation.py": {
+      "batch_accesses": [
+        [
+          86,
+          "observed"
+        ],
+        [
+          90,
+          "target"
+        ],
+        [
+          94,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          99,
+          "frequency_linear_interpolate(observed, mask)"
+        ]
+      ]
+    },
+    "scripts/evaluate_multimask.py": {
+      "batch_accesses": [
+        [
+          203,
+          "target"
+        ],
+        [
+          204,
+          "observed"
+        ],
+        [
+          205,
+          "mask"
+        ],
+        [
+          209,
+          "sample_index"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          220,
+          "interpolate(observed, mask)"
+        ],
+        [
+          229,
+          "models[key](interpolated, mask)"
+        ]
+      ]
+    },
+    "scripts/evaluate_scaleformer_robustness.py": {
+      "batch_accesses": [
+        [
+          294,
+          "observed"
+        ],
+        [
+          301,
+          "target"
+        ],
+        [
+          308,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          343,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          426,
+          "model(interpolated, mask)"
+        ]
+      ]
+    },
+    "scripts/evaluate_scaleformer_scalability.py": {
+      "batch_accesses": [
+        [
+          429,
+          "target"
+        ],
+        [
+          433,
+          "sample_index"
+        ],
+        [
+          461,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          547,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          628,
+          "model(interpolated, mask)"
+        ]
+      ]
+    },
+    "scripts/sweep_interpolation.py": {
+      "batch_accesses": [
+        [
+          128,
+          "observed"
+        ],
+        [
+          129,
+          "target"
+        ],
+        [
+          130,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          133,
+          "frequency_linear_interpolate(observed, mask)"
+        ]
+      ]
+    },
+    "scripts/train_cnn.py": {
+      "batch_accesses": [
+        [
+          111,
+          "observed"
+        ],
+        [
+          118,
+          "target"
+        ],
+        [
+          125,
+          "mask"
+        ],
+        [
+          506,
+          "observed"
+        ],
+        [
+          513,
+          "target"
+        ],
+        [
+          520,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          133,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          144,
+          "model(interpolated, mask)"
+        ],
+        [
+          149,
+          "missing_region_mse(prediction, target, mask)"
+        ],
+        [
+          528,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          543,
+          "model(interpolated, mask)"
+        ],
+        [
+          548,
+          "missing_region_mse(prediction, target, mask)"
+        ]
+      ]
+    },
+    "scripts/train_frequency_transformer.py": {
+      "batch_accesses": [
+        [
+          124,
+          "observed"
+        ],
+        [
+          125,
+          "target"
+        ],
+        [
+          126,
+          "mask"
+        ],
+        [
+          369,
+          "observed"
+        ],
+        [
+          370,
+          "target"
+        ],
+        [
+          371,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          128,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          135,
+          "model(interpolated, mask)"
+        ],
+        [
+          136,
+          "missing_region_mse(prediction, target, mask)"
+        ],
+        [
+          373,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          382,
+          "model(interpolated, mask)"
+        ],
+        [
+          383,
+          "missing_region_mse(prediction, target, mask)"
+        ]
+      ]
+    },
+    "scripts/train_frequency_transformer1.py": {
+      "batch_accesses": [
+        [
+          127,
+          "observed"
+        ],
+        [
+          134,
+          "target"
+        ],
+        [
+          141,
+          "mask"
+        ],
+        [
+          578,
+          "observed"
+        ],
+        [
+          585,
+          "target"
+        ],
+        [
+          592,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          149,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          160,
+          "model(interpolated, mask)"
+        ],
+        [
+          165,
+          "missing_region_mse(prediction, target, mask)"
+        ],
+        [
+          600,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          615,
+          "model(interpolated, mask)"
+        ],
+        [
+          620,
+          "missing_region_mse(prediction, target, mask)"
+        ]
+      ]
+    },
+    "scripts/train_scaleformer.py": {
+      "batch_accesses": [
+        [
+          110,
+          "observed"
+        ],
+        [
+          117,
+          "target"
+        ],
+        [
+          124,
+          "mask"
+        ],
+        [
+          612,
+          "observed"
+        ],
+        [
+          619,
+          "target"
+        ],
+        [
+          626,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          132,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          143,
+          "model(interpolated, mask)"
+        ],
+        [
+          148,
+          "missing_region_mse(prediction, target, mask)"
+        ],
+        [
+          634,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          649,
+          "model(interpolated, mask)"
+        ],
+        [
+          654,
+          "missing_region_mse(prediction, target, mask)"
+        ]
+      ]
+    },
+    "scripts/train_scaleformer_ablation.py": {
+      "batch_accesses": [
+        [
+          110,
+          "observed"
+        ],
+        [
+          117,
+          "target"
+        ],
+        [
+          124,
+          "mask"
+        ],
+        [
+          625,
+          "observed"
+        ],
+        [
+          632,
+          "target"
+        ],
+        [
+          639,
+          "mask"
+        ]
+      ],
+      "prediction_and_loss_calls": [
+        [
+          132,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          143,
+          "model(interpolated, mask)"
+        ],
+        [
+          148,
+          "missing_region_mse(prediction, target, mask)"
+        ],
+        [
+          647,
+          "frequency_linear_interpolate(observed, mask)"
+        ],
+        [
+          662,
+          "model(interpolated, mask)"
+        ],
+        [
+          667,
+          "missing_region_mse(prediction, target, mask)"
+        ]
+      ]
+    }
+  },
+  "verified_signatures": [
+    {
+      "path": "src/models/interpolation.py",
+      "class_name": null,
+      "function": "frequency_linear_interpolate",
+      "arguments": [
+        "observed",
+        "mask"
+      ],
+      "lines": [
+        44,
+        295
+      ]
+    },
+    {
+      "path": "src/models/cnn_baseline.py",
+      "class_name": "ResidualFrequencyCNN",
+      "function": "forward",
+      "arguments": [
+        "self",
+        "interpolated",
+        "mask"
+      ],
+      "lines": [
+        165,
+        288
+      ]
+    },
+    {
+      "path": "src/models/frequency_transformer_baseline.py",
+      "class_name": "FrequencyTransformerBaseline",
+      "function": "forward",
+      "arguments": [
+        "self",
+        "interpolated",
+        "mask"
+      ],
+      "lines": [
+        360,
+        505
+      ]
+    },
+    {
+      "path": "src/models/scaleformer.py",
+      "class_name": "ScaleFormer",
+      "function": "forward",
+      "arguments": [
+        "self",
+        "interpolated",
+        "mask"
+      ],
+      "lines": [
+        980,
+        1153
+      ]
+    },
+    {
+      "path": "src/models/scaleformer.py",
+      "class_name": "CoordinateEncoder",
+      "function": "forward",
+      "arguments": [
+        "self",
+        "num_antennas",
+        "num_subcarriers",
+        "device",
+        "dtype"
+      ],
+      "lines": [
+        359,
+        419
+      ]
+    }
+  ],
+  "verified_operations": [
+    {
+      "path": "src/data/dichasus_external.py",
+      "check": "CSI-only parser",
+      "source": "CSI_FEATURES = {\"csi\": tf.io.FixedLenFeature([], tf.string)}",
+      "lines": [
+        26
+      ]
+    },
+    {
+      "path": "src/data/dichasus_external.py",
+      "check": "Fixed normalizer",
+      "source": "normalized = self.normalizer.normalize(raw)",
+      "lines": [
+        163
+      ]
+    },
+    {
+      "path": "src/data/dichasus_external.py",
+      "check": "External observation construction",
+      "source": "observed = apply_observation_mask(target, mask)",
+      "lines": [
+        180
+      ]
+    },
+    {
+      "path": "src/data/dichasus.py",
+      "check": "Original observation construction",
+      "source": "observed = apply_observation_mask(target, mask)",
+      "lines": [
+        466
+      ]
+    },
+    {
+      "path": "src/data/masking.py",
+      "check": "Elementwise observation masking",
+      "source": "return csi * mask.unsqueeze(0)",
+      "lines": [
+        260
+      ]
+    },
+    {
+      "path": "src/data/dichasus.py",
+      "check": "Fixed real normalization",
+      "source": "normalized[0] = (csi[..., 0] - self.mean_real) / self.std_real",
+      "lines": [
+        215
+      ]
+    },
+    {
+      "path": "src/data/dichasus.py",
+      "check": "Fixed imaginary normalization",
+      "source": "normalized[1] = (csi[..., 1] - self.mean_imag) / self.std_imag",
+      "lines": [
+        220
+      ]
+    },
+    {
+      "path": "scripts/evaluate_scaleformer_scalability.py",
+      "check": "Reduced-grid simulated measurements",
+      "source": "observed = target * mask",
+      "lines": [
+        526
+      ]
+    },
+    {
+      "path": "scripts/evaluate_multimask.py",
+      "check": "Primary interpolation",
+      "source": "interpolated = interpolate(observed, mask)",
+      "lines": [
+        220
+      ]
+    },
+    {
+      "path": "scripts/evaluate_multimask.py",
+      "check": "Primary prediction",
+      "source": "pred = models[key](interpolated, mask)",
+      "lines": [
+        229
+      ]
+    },
+    {
+      "path": "scripts/evaluate_multimask.py",
+      "check": "Reference denormalization",
+      "source": "target_physical = normalizer.denormalize_tensor(target_cpu)",
+      "lines": [
+        222
+      ]
+    },
+    {
+      "path": "scripts/evaluate_multimask.py",
+      "check": "Prediction denormalization",
+      "source": "pred_physical = normalizer.denormalize_tensor(pred.detach().float().cpu())",
+      "lines": [
+        234
+      ]
+    },
+    {
+      "path": "scripts/evaluate_multimask.py",
+      "check": "Metric-only reference",
+      "source": "metrics[key][metric].update(prediction=pred_physical, target=target_physical, mask=mask_cpu)",
+      "lines": [
+        236
+      ]
+    },
+    {
+      "path": "src/models/cnn_baseline.py",
+      "check": "CNN missing-only correction",
+      "source": "residual = residual * missing_frequency_mask",
+      "lines": [
+        271
+      ]
+    },
+    {
+      "path": "src/models/frequency_transformer_baseline.py",
+      "check": "Transformer missing-only correction",
+      "source": "reconstruction = interpolated + residual * missing_mask",
+      "lines": [
+        499
+      ]
+    },
+    {
+      "path": "src/models/scaleformer.py",
+      "check": "SCALE-Former missing-only correction",
+      "source": "prediction = interpolated + residual * missing_mask",
+      "lines": [
+        1147
+      ]
+    },
+    {
+      "path": "src/metrics/nmse.py",
+      "check": "Missing-region numerator",
+      "source": "error = error * missing_mask",
+      "lines": [
+        166
+      ]
+    },
+    {
+      "path": "src/metrics/nmse.py",
+      "check": "Missing-region denominator",
+      "source": "target = target * missing_mask",
+      "lines": [
+        167
+      ]
+    },
+    {
+      "path": "src/metrics/nmse.py",
+      "check": "Aggregate numerator",
+      "source": "self.numerator += float(numerator.detach().cpu().item())",
+      "lines": [
+        267
+      ]
+    },
+    {
+      "path": "src/metrics/nmse.py",
+      "check": "Aggregate denominator",
+      "source": "self.denominator += float(denominator.detach().cpu().item())",
+      "lines": [
+        271
+      ]
+    }
+  ],
+  "static_source_review_findings": {
+    "primary_prediction_inputs": [
+      "interpolated_observed_csi",
+      "mask"
+    ],
+    "interpolation_inputs": [
+      "observed_csi",
+      "mask"
+    ],
+    "external_adapter_fields": [
+      "observed",
+      "target",
+      "mask",
+      "sample_index"
+    ],
+    "reference_role": "construct simulated sparse observations; training loss; evaluation metrics and integrity checks",
+    "coordinates": "internally generated antenna and frequency grid indices; not receiver localization",
+    "metadata_required_by_reviewed_prediction_paths": [],
+    "normalization": "fixed original training statistics; elementwise",
+    "metric": "original measured scale; aggregate numerator and denominator; full and missing regions",
+    "scalability_evaluator": "separate reduced-grid experiment; constructs sparse input as target times mask; not selected for external primary evaluation"
+  },
+  "scope_limitations": [
+    "Fingerprint-bound manual source review plus targeted AST checks, not a general-purpose formal information-flow proof.",
+    "Checkpoint bytes verified, but checkpoint contents not deserialized or tested.",
+    "Source contract verified for existing code; future external evaluator requires separate review and runtime qualification.",
+    "No external raw files decoded or rehashed in this step; prior campaign evidence retained.",
+    "No runtime counterfactual invariance tests conducted."
+  ],
+  "model_input_dependency_static_audit_completed": true,
+  "runtime_dependency_qualification_completed": false,
+  "model_loaded": false,
+  "model_inference_performed": false,
+  "training_performed": false,
+  "external_normalization_fitted": false,
+  "external_evaluation_authorized": false
+}
