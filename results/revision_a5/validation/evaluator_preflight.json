@@ -1,0 +1,14 @@
+{
+  "revision": "A5.5.2",
+  "status": "IMPLEMENTATION_PREFLIGHT_PASSED",
+  "git_baseline": "ebba1f41b04f43ba561d0aedceb0e70cb16dc02e",
+  "protocol_sha256": "7870E9EE6A071343A72EE2186C1A5FA78639BD1615FAEC23C8B87A14CD5912CA",
+  "evaluator_sha256": "59ED45A4586F864BFB3D0341CDFA25DA5CD6425F1745E3B018EFDD6DF5C14F25",
+  "verified_protected_fingerprints": 79,
+  "external_run_sizes_verified": 6,
+  "synthetic_negative_controls_passed": 6,
+  "model_loaded": false,
+  "model_inference_performed": false,
+  "training_performed": false,
+  "external_evaluation_authorized": false
+}
