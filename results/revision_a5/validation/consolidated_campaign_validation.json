@@ -1,0 +1,348 @@
+{
+  "revision": "A5.4.6",
+  "status": "COMPLETE_CAMPAIGN_VALIDATION_PASSED",
+  "dataset": "DICHASUS-015x",
+  "dataset_doi": "10.18419/DARUS-2202",
+  "dataset_version": "1.0",
+  "publisher_count_source": "https://dichasus.github.io/datasets/data/dichasus-015x/",
+  "publisher_counts_verified_date": "2026-12-16",
+  "git_baseline": "b45db26a0a78ab1d2d55c1d04c309ea5fcfb843e",
+  "inventory_sha256": "857C2FB2F5CDE1FF3816BFD6A14DD2D197004FAF7009B58207F2FBD82FEC9646",
+  "consolidation_script_sha256": "87924665E3996A325E970C95887C8D3210C1D648547C24FF5F8A2AC19B225042",
+  "original_audit_script_sha256": "92011F78360F6D06D57B23472D1BD3388C7713CCC0D43721207D71230730310D",
+  "campaign_audit_script_sha256": "EF566AC17FAC0E52D429FED0B94A79D0B85E3601C69C1F4B8038732E78040B55",
+  "normalization_sha256": "B0CD7750F470D78B4BEBF86E0BB622E17809B17051BDD4346740B2788C14A9CA",
+  "original_protocol_sha256": "15117C3C1DABF3BF93F0F589349A21E0C2D3A87AB6AF32703327448C403216E9",
+  "adapter_sha256": "D880B5DB2ED3FE370C58009F68AFCC172553431A86B494616BDD7B6E51F683EC",
+  "published_runs": 6,
+  "validated_runs": 6,
+  "publisher_total_records": 86805,
+  "verified_raw_records": 86805,
+  "verified_preprocessed_records": 86805,
+  "publisher_record_count_difference": 0,
+  "excluded_records": 0,
+  "total_measurement_bytes": 22799940885,
+  "total_measurement_gib": 21.23409964609891,
+  "complex_channel_coefficients": 2844426240,
+  "raw_scalar_csi_values": 5688852480,
+  "raw_tensor_shape": [
+    32,
+    1024,
+    2
+  ],
+  "raw_tensor_dtype": "float32",
+  "validation_violations": {
+    "invalid_shape_records": 0,
+    "nonfinite_records": 0,
+    "zero_energy_records": 0,
+    "invalid_preprocessing_records": 0
+  },
+  "observed_frequencies": 51,
+  "requested_density": 0.05,
+  "actual_density": 0.0498046875,
+  "mask_base_seed": 42,
+  "mask_seed_policy": "base seed plus run-local sample index",
+  "mask_sequence_reused_across_runs": true,
+  "pooled_statistics": {
+    "real": {
+      "count": 2844426240,
+      "sum": 7401351.0195541065,
+      "squared_sum": 19106382186.019184,
+      "mean": 0.0026020541209583648,
+      "std": 2.5917414427796945,
+      "min": -16.001501083374023,
+      "max": 15.53056812286377,
+      "std_ddof": 0
+    },
+    "imag": {
+      "count": 2844426240,
+      "sum": 4164423.0365155935,
+      "squared_sum": 19109999903.841553,
+      "mean": 0.0014640643437868136,
+      "std": 2.591987692001037,
+      "min": -15.449724197387695,
+      "max": 15.437359809875488,
+      "std_ddof": 0
+    },
+    "energy": {
+      "count": 86805,
+      "sum": 38216382089.85951,
+      "squared_sum": 2.0758712928900064e+16,
+      "mean": 440255.53931063315,
+      "std": 212877.81367586047,
+      "min": 24758.022744870716,
+      "max": 1769069.0627649236,
+      "std_ddof": 0
+    }
+  },
+  "statistics_std_ddof": 0,
+  "statistics_for_descriptive_analysis_only": true,
+  "pooled_percentiles_computed": false,
+  "moment_reconstruction_runs": [
+    "0152"
+  ],
+  "raw_files_rehashed_in_this_step": false,
+  "raw_files_redecoded_in_this_step": false,
+  "available_storage_gib": 6.197002410888672,
+  "minimum_storage_reserve_gib": 5,
+  "model_loaded": false,
+  "model_inference_performed": false,
+  "training_performed": false,
+  "external_normalization_fitted": false,
+  "model_input_dependency_audit_completed": false,
+  "external_evaluation_authorized": false,
+  "runs": [
+    {
+      "run": "0152",
+      "publisher_record_count": 13496,
+      "verified_raw_records": 13496,
+      "verified_preprocessed_records": 13496,
+      "publisher_count_difference": 0,
+      "file": "data/dichasus_015x/dichasus-0152.tfrecords",
+      "file_bytes": 3544818872,
+      "file_sha256": "44719D15310BCCC9271788B22597D0AAEB15B7544587EC7CC9BA171F96850737",
+      "publisher_md5": "1484c239cf6286a11adeece654006864",
+      "validation_report": "results/revision_a5/validation/full_dataset_audit_0152.json",
+      "validation_report_sha256": "D4290CBA536CB8D75FDD1BC2CEF8391328A70D37C97795D722AF0883BAAF3E1F",
+      "audit_script_sha256": "92011F78360F6D06D57B23472D1BD3388C7713CCC0D43721207D71230730310D",
+      "ordered_binary_mask_sha256": "7300C6D3EAACF673641FCE1707BC395A6834A7EC290A5DA0F75FA58D2C66E44D",
+      "raw_component_statistics": {
+        "real": {
+          "mean": 0.0037952466209383797,
+          "std": 2.5320194259618782,
+          "min": -14.890292167663574,
+          "max": 14.942890167236328,
+          "values": 442236928
+        },
+        "imag": {
+          "mean": 0.001281360757884441,
+          "std": 2.5336994660684113,
+          "min": -14.572967529296875,
+          "max": 15.39655876159668,
+          "values": 442236928
+        }
+      },
+      "raw_energy_statistics": {
+        "mean": 420438.7173526922,
+        "std": 212855.58348246414,
+        "min": 61105.19310818271,
+        "median": 385554.4388407033,
+        "max": 1621950.5781755068,
+        "p05": 156222.92296837902,
+        "p95": 832237.4958636784
+      },
+      "moment_source": "reconstructed_from_saved_population_statistics",
+      "status": "PASSED"
+    },
+    {
+      "run": "0153",
+      "publisher_record_count": 14297,
+      "verified_raw_records": 14297,
+      "verified_preprocessed_records": 14297,
+      "publisher_count_difference": 0,
+      "file": "data/dichasus_015x/dichasus-0153.tfrecords",
+      "file_bytes": 3755207129,
+      "file_sha256": "D883A098D3FBA304D38B3456B7BC6ECAB8BF98E4BC6097148F118F6C0692157B",
+      "publisher_md5": "ca63ee98f9d972b00531f3cccea76769",
+      "validation_report": "results/revision_a5/validation/full_dataset_audit_0153.json",
+      "validation_report_sha256": "4511A4B2F86D5B8B6D2B50A9EC794C728C4530A5C73EAE2BF2C9399C7E382F9A",
+      "audit_script_sha256": "EF566AC17FAC0E52D429FED0B94A79D0B85E3601C69C1F4B8038732E78040B55",
+      "ordered_binary_mask_sha256": "8B4B2DE324D55767F5C8FCEF0BD9FEF41A6A893E9ECB5166B3D60AFDD334BCDF",
+      "raw_component_statistics": {
+        "real": {
+          "mean": -0.00011258337173892041,
+          "std": 2.5334724910292135,
+          "min": -16.001501083374023,
+          "max": 15.260449409484863,
+          "values": 468484096
+        },
+        "imag": {
+          "mean": -0.0032664654976107587,
+          "std": 2.5336932051984355,
+          "min": -14.634708404541016,
+          "max": 15.17165756225586,
+          "values": 468484096
+        }
+      },
+      "raw_energy_statistics": {
+        "mean": 420678.6905159092,
+        "std": 209202.51649975323,
+        "min": 60091.86019493662,
+        "median": 387656.8925366199,
+        "max": 1619128.090668777,
+        "p05": 155175.53767941816,
+        "p95": 813360.4413169487
+      },
+      "moment_source": "retained_streaming_moments",
+      "status": "PASSED"
+    },
+    {
+      "run": "0154",
+      "publisher_record_count": 15233,
+      "verified_raw_records": 15233,
+      "verified_preprocessed_records": 15233,
+      "publisher_count_difference": 0,
+      "file": "data/dichasus_015x/dichasus-0154.tfrecords",
+      "file_bytes": 4001054081,
+      "file_sha256": "0FBC9F17E0C86D877D76A951167755C1B0C1894AE8793ED55C09540A8173B30C",
+      "publisher_md5": "c50fbaa700bfaabd1f30d143c0ecfada",
+      "validation_report": "results/revision_a5/validation/full_dataset_audit_0154.json",
+      "validation_report_sha256": "8B010E2FF3812EA6B22D7A63F7AB189FD6EFE9D65C627D616031AEF6EB8A20B1",
+      "audit_script_sha256": "EF566AC17FAC0E52D429FED0B94A79D0B85E3601C69C1F4B8038732E78040B55",
+      "ordered_binary_mask_sha256": "B8DD9A6C8877F1E1CA22DAC649830EDF87A3AA6D228FADAE9CC6EB1FCA902242",
+      "raw_component_statistics": {
+        "real": {
+          "mean": 0.005678742872922517,
+          "std": 2.6043061195108814,
+          "min": -15.198904037475586,
+          "max": 15.247533798217773,
+          "values": 499154944
+        },
+        "imag": {
+          "mean": 0.0006449413928622911,
+          "std": 2.60735278007098,
+          "min": -15.044204711914062,
+          "max": 15.130959510803223,
+          "values": 499154944
+        }
+      },
+      "raw_energy_statistics": {
+        "mean": 445013.41136274196,
+        "std": 226332.81176577855,
+        "min": 56776.652304084826,
+        "median": 407399.6525673953,
+        "max": 1769069.0627649236,
+        "p05": 160135.43066144772,
+        "p95": 898463.0546444424
+      },
+      "moment_source": "retained_streaming_moments",
+      "status": "PASSED"
+    },
+    {
+      "run": "0155",
+      "publisher_record_count": 16137,
+      "verified_raw_records": 16137,
+      "verified_preprocessed_records": 16137,
+      "publisher_count_difference": 0,
+      "file": "data/dichasus_015x/dichasus-0155.tfrecords",
+      "file_bytes": 4238496009,
+      "file_sha256": "13BEFB60BC01F721BDBFD835140E6467EBD1E5E396EA6F7FCEC13F1355F48BDD",
+      "publisher_md5": "342961451b55b015d282f4015808f50d",
+      "validation_report": "results/revision_a5/validation/full_dataset_audit_0155.json",
+      "validation_report_sha256": "6D9395083E2B033AE6AD04B3FB6310EB2CDEDD87483AB3ED0F231F2ECE550D60",
+      "audit_script_sha256": "EF566AC17FAC0E52D429FED0B94A79D0B85E3601C69C1F4B8038732E78040B55",
+      "ordered_binary_mask_sha256": "D6C4D16C4FB1D645EBC2B4A471B33090622323405A4F5410B12A047295892803",
+      "raw_component_statistics": {
+        "real": {
+          "mean": 0.001221645723386669,
+          "std": 2.633486297051784,
+          "min": -14.87004566192627,
+          "max": 14.841577529907227,
+          "values": 528777216
+        },
+        "imag": {
+          "mean": 0.00258706873058059,
+          "std": 2.6314107225525873,
+          "min": -14.856290817260742,
+          "max": 14.826092720031738,
+          "values": 528777216
+        }
+      },
+      "raw_energy_statistics": {
+        "mean": 454150.73883313534,
+        "std": 204291.9805266668,
+        "min": 24758.022744870716,
+        "median": 443114.37385706964,
+        "max": 1680857.0437055836,
+        "p05": 173941.83805410127,
+        "p95": 807848.0512603881
+      },
+      "moment_source": "retained_streaming_moments",
+      "status": "PASSED"
+    },
+    {
+      "run": "0157",
+      "publisher_record_count": 14511,
+      "verified_raw_records": 14511,
+      "verified_preprocessed_records": 14511,
+      "publisher_count_difference": 0,
+      "file": "data/dichasus_015x/dichasus-0157.tfrecords",
+      "file_bytes": 3811415727,
+      "file_sha256": "887534F10B6159DA1336C422F92A41750B1010E134AD499AE6AE48021FFF1955",
+      "publisher_md5": "23784e763380f3386ab45fef3dde12a4",
+      "validation_report": "results/revision_a5/validation/full_dataset_audit_0157.json",
+      "validation_report_sha256": "E200D9B0A72520C06D4EBE27040D3A6EF5304A75E054F28A1BA64BCED041C3C5",
+      "audit_script_sha256": "EF566AC17FAC0E52D429FED0B94A79D0B85E3601C69C1F4B8038732E78040B55",
+      "ordered_binary_mask_sha256": "2B1897536E5DBB143271593890C5085E44FE5168D55B6AEFDB30F477EB13DCE4",
+      "raw_component_statistics": {
+        "real": {
+          "mean": 0.0018316304069123253,
+          "std": 2.6466940978230227,
+          "min": -14.908164024353027,
+          "max": 15.323848724365234,
+          "values": 475496448
+        },
+        "imag": {
+          "mean": 0.0038068412852646587,
+          "std": 2.648101961041671,
+          "min": -15.449724197387695,
+          "max": 14.701275825500488,
+          "values": 475496448
+        }
+      },
+      "raw_energy_statistics": {
+        "mean": 459323.8504385436,
+        "std": 216668.63036734,
+        "min": 61704.81731929224,
+        "median": 426725.95590875356,
+        "max": 1580646.9655838937,
+        "p05": 180169.5550473571,
+        "p95": 876518.5124527825
+      },
+      "moment_source": "retained_streaming_moments",
+      "status": "PASSED"
+    },
+    {
+      "run": "0158",
+      "publisher_record_count": 13131,
+      "verified_raw_records": 13131,
+      "verified_preprocessed_records": 13131,
+      "publisher_count_difference": 0,
+      "file": "data/dichasus_015x/dichasus-0158.tfrecords",
+      "file_bytes": 3448949067,
+      "file_sha256": "0A3B8DF48A518904F3B34E7AD7F42DD1AD4623D5BEC2A5C8E71E290EBC3B6F59",
+      "publisher_md5": "8cb7461e3d62da46f02de3f9756ab3ca",
+      "validation_report": "results/revision_a5/validation/full_dataset_audit_0158.json",
+      "validation_report_sha256": "313FB5441FF5336F92B7CD5939D6CC2F72C691CDDD31FC94C086D8E5E4D541E0",
+      "audit_script_sha256": "EF566AC17FAC0E52D429FED0B94A79D0B85E3601C69C1F4B8038732E78040B55",
+      "ordered_binary_mask_sha256": "6FBD52C721F7D0AC908698FCEA71E2141C1592620BE936631CB3004703E6F094",
+      "raw_component_statistics": {
+        "real": {
+          "mean": 0.0033099907077247487,
+          "std": 2.587440583287091,
+          "min": -14.254444122314453,
+          "max": 15.53056812286377,
+          "values": 430276608
+        },
+        "imag": {
+          "mean": 0.003783605480163066,
+          "std": 2.584585029249652,
+          "min": -14.393588066101074,
+          "max": 15.437359809875488,
+          "values": 430276608
+        }
+      },
+      "raw_energy_statistics": {
+        "mean": 438270.4866810575,
+        "std": 203155.53369176158,
+        "min": 38139.57248664262,
+        "median": 412642.08014015853,
+        "max": 1353451.354330287,
+        "p05": 170387.66365240212,
+        "p95": 808237.8125985153
+      },
+      "moment_source": "retained_streaming_moments",
+      "status": "PASSED"
+    }
+  ]
+}
