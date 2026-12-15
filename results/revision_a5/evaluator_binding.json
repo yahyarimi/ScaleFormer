@@ -1,0 +1,59 @@
+{
+  "revision": "A5.5.3",
+  "status": "EVALUATOR_REVIEWED_QUALIFICATION_AUTHORIZED",
+  "git_baseline": "e1ef17b63654edd658b71a85b2f0722b830b3f11",
+  "experiment_id": "SCALEFORMER_REVISION_A5_EXTERNAL_V1",
+  "protocol_sha256": "7870E9EE6A071343A72EE2186C1A5FA78639BD1615FAEC23C8B87A14CD5912CA",
+  "evaluator_sha256": "59ED45A4586F864BFB3D0341CDFA25DA5CD6425F1745E3B018EFDD6DF5C14F25",
+  "preflight_sha256": "B95D10CE1F48F659013608D10641DC794A701C91EF9789A8952807DC6407C905",
+  "review": {
+    "method": "Static source review and synthetic software verification",
+    "prediction_path_reviewed": true,
+    "original_model_loader_reuse_reviewed": true,
+    "reference_target_separation_reviewed": true,
+    "counterfactual_control_reviewed": true,
+    "positive_observation_control_reviewed": true,
+    "metric_accumulation_reviewed": true,
+    "mask_and_sample_integrity_reviewed": true,
+    "model_state_integrity_reviewed": true,
+    "gpu_memory_safeguards_reviewed": true,
+    "atomic_result_publication_reviewed": true,
+    "authorization_and_resume_gates_reviewed": true,
+    "local_missing_binding_lock_test_passed": true,
+    "synthetic_negative_controls_passed": 6
+  },
+  "qualification": {
+    "authorized_after_binding_git_closure": true,
+    "runs": [
+      "0152",
+      "0153",
+      "0154",
+      "0155",
+      "0157",
+      "0158"
+    ],
+    "samples_per_run": 16,
+    "total_unique_measurements": 96,
+    "normal_prediction_count": 960,
+    "counterfactual_prediction_count": 960,
+    "positive_control_prediction_count": 960,
+    "total_sample_level_operations": 2880,
+    "maximum_observed_error": 1e-06,
+    "maximum_counterfactual_difference": 1e-06,
+    "minimum_positive_control_change": 0.99,
+    "require_all_nine_checkpoints": true
+  },
+  "runtime_qualification_completed": false,
+  "model_loaded_during_review": false,
+  "model_inference_performed_during_review": false,
+  "training_performed": false,
+  "external_normalization_fitted": false,
+  "full_evaluation_authorized": false,
+  "full_evaluation_unlock_condition": "All six committed qualification reports must pass the frozen evaluator validation gates.",
+  "limitations": [
+    "Static review is not a general information-flow proof.",
+    "Synthetic software checks are not measured CSI results.",
+    "Actual CUDA execution remains unqualified.",
+    "No external performance-based tuning or selection."
+  ]
+}
