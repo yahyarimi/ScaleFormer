@@ -1,0 +1,673 @@
+{
+  "experiment_id": "SCALEFORMER_REVISION_A5_EXTERNAL_V1",
+  "revision": "A5.5.1",
+  "status": "DESIGN_FROZEN_BEFORE_EXTERNAL_INFERENCE",
+  "git_baseline": "d18c728cb716136f87b09258ed2d614fe83fdacf",
+  "freeze_script_sha256": "3585C7CD7F73E6FE299695668F3ACB0D720254B89DC3D9E9C77A770825E88022",
+  "objective": "Zero-shot cross-campaign sparse CSI reconstruction using original frozen checkpoints and training normalization.",
+  "dataset": {
+    "name": "DICHASUS-015x",
+    "doi": "10.18419/DARUS-2202",
+    "version": "1.0",
+    "runs": [
+      {
+        "run": "0152",
+        "path": "data/dichasus_015x/dichasus-0152.tfrecords",
+        "bytes": 3544818872,
+        "sha256": "44719D15310BCCC9271788B22597D0AAEB15B7544587EC7CC9BA171F96850737",
+        "records": 13496,
+        "ordered_binary_mask_sha256": "7300C6D3EAACF673641FCE1707BC395A6834A7EC290A5DA0F75FA58D2C66E44D"
+      },
+      {
+        "run": "0153",
+        "path": "data/dichasus_015x/dichasus-0153.tfrecords",
+        "bytes": 3755207129,
+        "sha256": "D883A098D3FBA304D38B3456B7BC6ECAB8BF98E4BC6097148F118F6C0692157B",
+        "records": 14297,
+        "ordered_binary_mask_sha256": "8B4B2DE324D55767F5C8FCEF0BD9FEF41A6A893E9ECB5166B3D60AFDD334BCDF"
+      },
+      {
+        "run": "0154",
+        "path": "data/dichasus_015x/dichasus-0154.tfrecords",
+        "bytes": 4001054081,
+        "sha256": "0FBC9F17E0C86D877D76A951167755C1B0C1894AE8793ED55C09540A8173B30C",
+        "records": 15233,
+        "ordered_binary_mask_sha256": "B8DD9A6C8877F1E1CA22DAC649830EDF87A3AA6D228FADAE9CC6EB1FCA902242"
+      },
+      {
+        "run": "0155",
+        "path": "data/dichasus_015x/dichasus-0155.tfrecords",
+        "bytes": 4238496009,
+        "sha256": "13BEFB60BC01F721BDBFD835140E6467EBD1E5E396EA6F7FCEC13F1355F48BDD",
+        "records": 16137,
+        "ordered_binary_mask_sha256": "D6C4D16C4FB1D645EBC2B4A471B33090622323405A4F5410B12A047295892803"
+      },
+      {
+        "run": "0157",
+        "path": "data/dichasus_015x/dichasus-0157.tfrecords",
+        "bytes": 3811415727,
+        "sha256": "887534F10B6159DA1336C422F92A41750B1010E134AD499AE6AE48021FFF1955",
+        "records": 14511,
+        "ordered_binary_mask_sha256": "2B1897536E5DBB143271593890C5085E44FE5168D55B6AEFDB30F477EB13DCE4"
+      },
+      {
+        "run": "0158",
+        "path": "data/dichasus_015x/dichasus-0158.tfrecords",
+        "bytes": 3448949067,
+        "sha256": "0A3B8DF48A518904F3B34E7AD7F42DD1AD4623D5BEC2A5C8E71E290EBC3B6F59",
+        "records": 13131,
+        "ordered_binary_mask_sha256": "6FBD52C721F7D0AC908698FCEA71E2141C1592620BE936631CB3004703E6F094"
+      }
+    ],
+    "records": 86805,
+    "bytes": 22799940885,
+    "selection": "all six published runs; no exclusions",
+    "num_antennas": 32,
+    "num_subcarriers": 1024
+  },
+  "mask": {
+    "pattern": "random",
+    "requested_density": 0.05,
+    "observed_subcarriers": 51,
+    "actual_density": 0.0498046875,
+    "base_seed": 42,
+    "seed_rule": "42 + run-local zero-based index",
+    "shared_across_antennas": true,
+    "shared_across_methods_and_training_seeds": true,
+    "sequence_restarts_each_run": true,
+    "digest": "SHA-256 of ordered contiguous uint8 full masks (1,32,1024) matching per-run audit",
+    "additional_mask_seeds": [],
+    "no_performance_based_mask_selection": true
+  },
+  "models": {
+    "methods": [
+      "interpolation",
+      "cnn",
+      "transformer",
+      "scaleformer"
+    ],
+    "training_seeds": [
+      7,
+      42,
+      123
+    ],
+    "expected_parameters": {
+      "cnn": 60160,
+      "transformer": 108928,
+      "scaleformer": 100034
+    },
+    "checkpoints": [
+      {
+        "path": "checkpoints/cnn_seed7_best.pt",
+        "bytes": 753821,
+        "sha256": "5F546CACCE72FA4A6260E7D13ECD811C77709CEDA55022129C63A0CC9D4E210C"
+      },
+      {
+        "path": "checkpoints/frequency_transformer_seed7_bs4_best.pt",
+        "bytes": 1364005,
+        "sha256": "0FFFB5E90354C50D7820C2749C17E0404124C3A959C9F0C3386629A783B4323B"
+      },
+      {
+        "path": "checkpoints/scaleformer_seed7_bs4_best.pt",
+        "bytes": 1304241,
+        "sha256": "D90FA45C6AF8863F625D7274F55D641B8BF9644E2AC8B82FE7A4F9A4409BCF6D"
+      },
+      {
+        "path": "checkpoints/cnn_seed42_best.pt",
+        "bytes": 753927,
+        "sha256": "6884A725A73029C87EE3CF9663648BDA30D3C885921B29BDFA7ECDAF22671872"
+      },
+      {
+        "path": "checkpoints/frequency_transformer_seed42_bs4_best.pt",
+        "bytes": 1364179,
+        "sha256": "E2ED32BEAAB968A0641D55020DA8C942238AEA6E247F3A984DB6644A9DE1DD2E"
+      },
+      {
+        "path": "checkpoints/scaleformer_seed42_bs4_best.pt",
+        "bytes": 1304567,
+        "sha256": "679F54B769BA617EC4D5FC253639C9C863AC08FD9582E4E7860E04E26CA0BE92"
+      },
+      {
+        "path": "checkpoints/cnn_seed123_best.pt",
+        "bytes": 754033,
+        "sha256": "94CCFA22950B6B2068EC5D85D1BB62AB7C691A070B4DE1B8757E97D6D6744415"
+      },
+      {
+        "path": "checkpoints/frequency_transformer_seed123_bs4_best.pt",
+        "bytes": 1364353,
+        "sha256": "E26E0F8AD0BBB99F11FACE5F032E39D21D018D39F2B88A1D4C860329EA9E1A20"
+      },
+      {
+        "path": "checkpoints/scaleformer_seed123_bs4_best.pt",
+        "bytes": 1304893,
+        "sha256": "ECE472D53ADD4597F583700E2CD4366FD16DDDA0B397D3C6F0350738B6919611"
+      }
+    ],
+    "prediction_contract": "frequency_linear_interpolate(observed, mask); learned_model(interpolated, mask)",
+    "eval_mode": true,
+    "no_parameter_updates": true
+  },
+  "execution": {
+    "device": "cuda:0",
+    "batch_size": 8,
+    "num_workers": 0,
+    "pin_memory": true,
+    "drop_last": false,
+    "shuffle": false,
+    "learned_autocast": "float16",
+    "interpolation_precision": "float32",
+    "metric_device": "cpu",
+    "metric_input_precision": "float32",
+    "inference_mode": true,
+    "normalization": {
+      "path": "results/csv/training_normalization.json",
+      "bytes": 493,
+      "sha256": "B0CD7750F470D78B4BEBF86E0BB622E17809B17051BDD4346740B2788C14A9CA"
+    },
+    "minimum_storage_gib": 5,
+    "cuda_process_memory_fraction_limit": 0.75,
+    "minimum_cuda_free_bytes_before_model_loading": 536870912,
+    "report_peak_allocated_and_reserved_bytes": true,
+    "oom_policy": "stop, preserve verified results; no silent batch size or device changes",
+    "verify_external_run_sha256_before_and_after_each_run": true,
+    "verify_protected_input_hashes_before_and_after_execution": true,
+    "atomic_no_overwrite_results": true,
+    "validate_resume_artifacts": true,
+    "save_reconstructed_tensors": false,
+    "runtime_reference": {
+      "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "torch": "2.10.0+cu130",
+      "tensorflow": "2.21.0",
+      "cuda": "13.0",
+      "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "cudnn": 91200,
+      "device_capability": [
+        8,
+        6
+      ],
+      "batch_size": 8,
+      "learned_precision": "cuda_fp16_autocast",
+      "interpolation_precision": "float32"
+    }
+  },
+  "metrics": {
+    "primary": "missing_nmse_db",
+    "secondary": "full_nmse_db",
+    "max_observed_error": 1e-06,
+    "observed_error_domain": "normalized",
+    "implementation": "src/metrics/nmse.py AggregateNMSE",
+    "domain": "original measured CSI scale via fixed training denormalization",
+    "aggregation": "sum squared errors and reference energies before ratio and dB",
+    "retain_numerators_denominators": true,
+    "denominator_match_rel_tol": 1e-12,
+    "denominator_match_abs_tol": 1e-12,
+    "require_finite_predictions": true
+  },
+  "qualification": {
+    "runs": [
+      "0152",
+      "0153",
+      "0154",
+      "0155",
+      "0157",
+      "0158"
+    ],
+    "samples_per_run": 16,
+    "selection": "first 16 records of each run; no performance selection",
+    "normal_prediction_count": 960,
+    "require_all_nine_checkpoints": true,
+    "require_exact_indices_and_masks": true,
+    "counterfactual": "through the same prediction pathway, perturb finite missing target values by +1 in normalized domain, remask; require changed reference, identical observed and mask inputs, and identical predictions within max absolute 1e-6 for every method and seed; perturb observed value as positive control for observation preservation",
+    "smoke_scores_not_used_for_tuning_or_final_statistics": true,
+    "require_committed_qualification_before_full": true
+  },
+  "full_evaluation": {
+    "run_order": [
+      "0152",
+      "0153",
+      "0154",
+      "0155",
+      "0157",
+      "0158"
+    ],
+    "records": 86805,
+    "methods_per_record": 10,
+    "sample_level_reconstructions": 868050,
+    "result_rows_per_run": 10,
+    "total_result_rows": 60,
+    "include_partial_final_batch": true,
+    "no_selective_reporting": true
+  },
+  "analysis": {
+    "in_domain_reference": {
+      "path": "results/revision_a2/assignments/test/reproduce_42.json",
+      "sha256": "BA9741873EEDCC9C794D64C117D5DED720C7D73E659829993ED3864DE3A4705C",
+      "run": "0057",
+      "records": 5001,
+      "base_seed": 42,
+      "note": "separate measured run, not paired sample-by-sample with external campaign"
+    },
+    "pooled_per_checkpoint": "sum run numerators / sum run denominators, then convert to dB",
+    "architecture_summary": "mean dB and sample SD across three frozen training seeds; interpolation single result",
+    "run_level_summary": "per-run results and unweighted descriptive mean across six run-level dB values, separate from energy-weighted pooled NMSE",
+    "paired_gain": "baseline minus SCALE-Former in dB for same run and training seed; interpolation compared to each learned seed; retain losses",
+    "domain_shift": "external minus in-domain reproduced 0057 NMSE in dB for same method and training seed",
+    "interpretation": "descriptive cross-campaign results, not independent records or causal effect of LoS; shared mask sequences across runs; single external mask assignment; no significance claims from record or seed counts"
+  },
+  "restrictions": {
+    "training": false,
+    "fine_tuning": false,
+    "external_normalization_fitting": false,
+    "hyperparameter_tuning": false,
+    "checkpoint_selection": false,
+    "performance_based_exclusion": false,
+    "modify_original_artifacts": false
+  },
+  "protected_input_fingerprints": [
+    {
+      "path": "results/revision_a2/frozen_protocol.json",
+      "bytes": 11887,
+      "sha256": "15117C3C1DABF3BF93F0F589349A21E0C2D3A87AB6AF32703327448C403216E9"
+    },
+    {
+      "path": "results/revision_a5/validation/consolidated_campaign_validation.json",
+      "bytes": 13682,
+      "sha256": "B0C57CDD142686933DD47909A79FFF5186917CD25FFF252A3056F25594A188DA"
+    },
+    {
+      "path": "results/revision_a5/validation/model_input_dependency_audit.json",
+      "bytes": 21316,
+      "sha256": "6D2498B157B965C076CBF1AF1B5EC8C41E7B19F72837C22D22CC2E292C29401E"
+    },
+    {
+      "path": "results/revision_a5/acquisition/consolidated_inventory.json",
+      "bytes": 5739,
+      "sha256": "857C2FB2F5CDE1FF3816BFD6A14DD2D197004FAF7009B58207F2FBD82FEC9646"
+    },
+    {
+      "path": "scripts/audit_external_dependencies.py",
+      "bytes": 29767,
+      "sha256": "2C3964FFCA8CE19C64F9C494DE7CBEA9CA55332BD7DA18716E15FD36A653AF53"
+    },
+    {
+      "path": "checkpoints/cnn_seed7_best.pt",
+      "bytes": 753821,
+      "sha256": "5F546CACCE72FA4A6260E7D13ECD811C77709CEDA55022129C63A0CC9D4E210C"
+    },
+    {
+      "path": "checkpoints/frequency_transformer_seed7_bs4_best.pt",
+      "bytes": 1364005,
+      "sha256": "0FFFB5E90354C50D7820C2749C17E0404124C3A959C9F0C3386629A783B4323B"
+    },
+    {
+      "path": "checkpoints/scaleformer_seed7_bs4_best.pt",
+      "bytes": 1304241,
+      "sha256": "D90FA45C6AF8863F625D7274F55D641B8BF9644E2AC8B82FE7A4F9A4409BCF6D"
+    },
+    {
+      "path": "checkpoints/cnn_seed42_best.pt",
+      "bytes": 753927,
+      "sha256": "6884A725A73029C87EE3CF9663648BDA30D3C885921B29BDFA7ECDAF22671872"
+    },
+    {
+      "path": "checkpoints/frequency_transformer_seed42_bs4_best.pt",
+      "bytes": 1364179,
+      "sha256": "E2ED32BEAAB968A0641D55020DA8C942238AEA6E247F3A984DB6644A9DE1DD2E"
+    },
+    {
+      "path": "checkpoints/scaleformer_seed42_bs4_best.pt",
+      "bytes": 1304567,
+      "sha256": "679F54B769BA617EC4D5FC253639C9C863AC08FD9582E4E7860E04E26CA0BE92"
+    },
+    {
+      "path": "checkpoints/cnn_seed123_best.pt",
+      "bytes": 754033,
+      "sha256": "94CCFA22950B6B2068EC5D85D1BB62AB7C691A070B4DE1B8757E97D6D6744415"
+    },
+    {
+      "path": "checkpoints/frequency_transformer_seed123_bs4_best.pt",
+      "bytes": 1364353,
+      "sha256": "E26E0F8AD0BBB99F11FACE5F032E39D21D018D39F2B88A1D4C860329EA9E1A20"
+    },
+    {
+      "path": "checkpoints/scaleformer_seed123_bs4_best.pt",
+      "bytes": 1304893,
+      "sha256": "ECE472D53ADD4597F583700E2CD4366FD16DDDA0B397D3C6F0350738B6919611"
+    },
+    {
+      "path": "results/csv/training_normalization.json",
+      "bytes": 493,
+      "sha256": "B0CD7750F470D78B4BEBF86E0BB622E17809B17051BDD4346740B2788C14A9CA"
+    },
+    {
+      "path": "data/dichasus_005x/dichasus-0056.tfrecords",
+      "bytes": 1370792880,
+      "sha256": "52DE6606E3009E63BD478BD0B056B1D73488B14D639F470677AFCA1C6B40BE0C"
+    },
+    {
+      "path": "data/dichasus_005x/dichasus-0057.tfrecords",
+      "bytes": 1313282604,
+      "sha256": "F5BA93789BA152AF9F88AD0A8835743B8C853D1B7F45D202AF1B94AC2A4A2B02"
+    },
+    {
+      "path": "src/data/dichasus.py",
+      "bytes": 11649,
+      "sha256": "E756D8F3E9259635FE4C5CE49E392F91E0FAC44548A8D31023325BB1EAE12126"
+    },
+    {
+      "path": "src/data/masking.py",
+      "bytes": 5997,
+      "sha256": "C259C7CB088AAC75E3A0582B02EA791E26029ABF2A3DE0E85CC303591DACA9EF"
+    },
+    {
+      "path": "src/metrics/nmse.py",
+      "bytes": 6889,
+      "sha256": "D03803B3F0C9F64AD02161247BB23D352BCB6AB5278A8C146CE53DE666028D47"
+    },
+    {
+      "path": "src/models/interpolation.py",
+      "bytes": 6685,
+      "sha256": "BB88663933A0426ABDCFB86253C1A09373AA98AE1C5B5816F2F3F9190972DDCF"
+    },
+    {
+      "path": "src/models/cnn_baseline.py",
+      "bytes": 6765,
+      "sha256": "63A1523EC219B8171D4620AF9608D9AD09CA2492F772CF7F6112B6EA2C14B7AF"
+    },
+    {
+      "path": "src/models/frequency_transformer_baseline.py",
+      "bytes": 11533,
+      "sha256": "6472AA13D35396C6DEEF746DFCD48C3339A3DBCE511B3A4F785738F8F09E88B7"
+    },
+    {
+      "path": "src/models/scaleformer.py",
+      "bytes": 26097,
+      "sha256": "D1224897E9BBD773E84B518D1243149FBE260E1735A74787AC60AF5C82A39D68"
+    },
+    {
+      "path": "scripts/evaluate_final_test.py",
+      "bytes": 28094,
+      "sha256": "C8CC8CC9E82E8FEDB56DFB77173EDD9CA7B2647DD3B79102A3CC7F759EE270F3"
+    },
+    {
+      "path": "scripts/evaluate_frequency_transformer_test.py",
+      "bytes": 23908,
+      "sha256": "B37D73E7C3EAA42521B71CF05585FC97799ED5BBBA249BA9511C1C4AE013A5D6"
+    },
+    {
+      "path": "scripts/evaluate_scaleformer_robustness.py",
+      "bytes": 21103,
+      "sha256": "DD33EE652D46C7FE04B650A323A6A3910D9DFA854C2EF542DB76D35FACF7D671"
+    },
+    {
+      "path": "scripts/train_frequency_transformer.py",
+      "bytes": 19576,
+      "sha256": "FC1642F5690D9B841B300A659E813D2AECBEC3EAFD4F8ADE80DC44F46FF4BF19"
+    },
+    {
+      "path": "results/csv/final_test_0057_per_seed.csv",
+      "bytes": 510,
+      "sha256": "E045B42BBE7B4532622E8D7C1B63BE1B3C79FFF87C63F973DF8ED843B2BDEF4E"
+    },
+    {
+      "path": "results/csv/final_test_0057_summary.csv",
+      "bytes": 438,
+      "sha256": "DA3CC31594B85CC209B7F2611EBA5DCA55C91AEBDEA59A0BF8D67D255135CE42"
+    },
+    {
+      "path": "results/csv/final_test_0057_summary.json",
+      "bytes": 3228,
+      "sha256": "BDA62A75CF45980F5D5F110F216D5FE0C79E10FC44927FC73F5DEAA513FA0B02"
+    },
+    {
+      "path": "results/csv/frequency_transformer_final_test_0057_per_seed.csv",
+      "bytes": 195,
+      "sha256": "3DE5812E069AA6B4890DF57CB9E34156B771FDD6D70D1C60C837A1A27385E61C"
+    },
+    {
+      "path": "results/csv/frequency_transformer_final_test_0057_summary.csv",
+      "bytes": 442,
+      "sha256": "BA6287970A0EFBFE8A6D04EAEF31E0F7D4EF34818F6A2836B5C096BFE9A032E3"
+    },
+    {
+      "path": "results/csv/frequency_transformer_final_test_0057_summary.json",
+      "bytes": 2717,
+      "sha256": "D46D4D6C14643788BB6E103C6ED1568BA1088AA52EE7E419D462F6BD69E96416"
+    },
+    {
+      "path": "results/csv/cnn_validation_3seed.csv",
+      "bytes": 185,
+      "sha256": "C41D8F14890702F1F7C1AFDB08F0354F9DFD38688DDE292762D9E42ED13619AF"
+    },
+    {
+      "path": "results/csv/scaleformer_validation_3seed.csv",
+      "bytes": 185,
+      "sha256": "64EE0BFD0254C472086AFBAD82707CAF5C4A72150DD3D0CD464D7F0E9C922E72"
+    },
+    {
+      "path": "results/csv/frequency_transformer_validation_3seed.csv",
+      "bytes": 292,
+      "sha256": "3D5BF076791CCCC6A903A6CC6D8D3EA736BEB55A211788339480D91662B16929"
+    },
+    {
+      "path": "results/csv/validation_interpolation_sweep.csv",
+      "bytes": 3135,
+      "sha256": "FE4482A02E81369C0341AFC3DEB64C2282963DF0292FCF46F885E310550EEADB"
+    },
+    {
+      "path": "results/paper/primary_results.csv",
+      "bytes": 829,
+      "sha256": "421DA2CBCEF9D243645A9C079D06B0D36454A917ED76BCBC9B044E8985AE288E"
+    },
+    {
+      "path": "results/paper/master_results.json",
+      "bytes": 7244,
+      "sha256": "C5790F28FB633EE6A1425E414FCFF193F61C22A1059E78EEDAB067028991C4C2"
+    },
+    {
+      "path": "scripts/analyze_multimask.py",
+      "bytes": 11293,
+      "sha256": "4B30206D76B7887AE5DC0D144BEF1FF0DA3165A7E7BE76D325593628D7AEB269"
+    },
+    {
+      "path": "scripts/audit_external_dataset.py",
+      "bytes": 9827,
+      "sha256": "92011F78360F6D06D57B23472D1BD3388C7713CCC0D43721207D71230730310D"
+    },
+    {
+      "path": "scripts/compute_training_stats.py",
+      "bytes": 4956,
+      "sha256": "735EA2F64347D8185DA50B4E81CE1987BC2FB61ACB7E5F8B2B279C3518C58D15"
+    },
+    {
+      "path": "scripts/evaluate_interpolation.py",
+      "bytes": 5921,
+      "sha256": "1DD89FCFC9547508F283393B4D2429AC1C76630AFD9EC5D1A8F2FA02BD8580A7"
+    },
+    {
+      "path": "scripts/evaluate_multimask.py",
+      "bytes": 17707,
+      "sha256": "D95E8AD84503A4DA266F4D891C614AFB6D6C9B36EF32426083327D700AE83F17"
+    },
+    {
+      "path": "scripts/evaluate_scaleformer_scalability.py",
+      "bytes": 26031,
+      "sha256": "6F41E01D0D81DC750787CE546059904CA0DA89E026C93A950FB1F453E9818181"
+    },
+    {
+      "path": "scripts/freeze_multimask_protocol.py",
+      "bytes": 12355,
+      "sha256": "4CCA6AD50F4C5AAE07EAFB2B238EA6FF92867BA44AB00508370270FF86AF8825"
+    },
+    {
+      "path": "scripts/refine_multimask_figures.py",
+      "bytes": 7866,
+      "sha256": "90DB4E92D4CBE5F215F7C06EE3DF9BD1A894E1285AB2E613A110294C42617061"
+    },
+    {
+      "path": "scripts/sweep_interpolation.py",
+      "bytes": 7247,
+      "sha256": "79A76A63B5E2638EE278DF55DD4A4A79FB1FBBA22A6A4FAE57C5564A0CB0C8E1"
+    },
+    {
+      "path": "scripts/train_cnn.py",
+      "bytes": 18721,
+      "sha256": "429F2B7C4B63F016DD9FA17A98D9542CB21527153C0E1438B2494E7D8D0B38CC"
+    },
+    {
+      "path": "scripts/train_frequency_transformer1.py",
+      "bytes": 22224,
+      "sha256": "58DDBE67A52CD85A27E2DF410C9EF2E393953E2ACDAC8DBCF1B83B9F9EC94A3B"
+    },
+    {
+      "path": "scripts/train_scaleformer.py",
+      "bytes": 22491,
+      "sha256": "A9E3F45C3A5C74780A5EC7242333A32E71146EDCFC36F0F91DC7D4DECDB245A4"
+    },
+    {
+      "path": "scripts/train_scaleformer_ablation.py",
+      "bytes": 22895,
+      "sha256": "F2CDEB7DDE7571AB634CC7E3081B226453CEAE24931C2633F9AC4B4DB6FC956B"
+    },
+    {
+      "path": "scripts/verify_external_adapter.py",
+      "bytes": 6916,
+      "sha256": "87544AC123E3EF3B530D6E9660FE2DB16BD02313A4C754318C9F6A01305A9727"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "src/data/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "src/data/dichasus_external.py",
+      "bytes": 5343,
+      "sha256": "D880B5DB2ED3FE370C58009F68AFCC172553431A86B494616BDD7B6E51F683EC"
+    },
+    {
+      "path": "src/metrics/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "src/models/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "src/training/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "src/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "scripts/audit_external_inventory.py",
+      "bytes": 12841,
+      "sha256": "369A0C406ED30A126CA9D0121D7DCAD5A45D7CFCD096CB7DDF17F34498E5E107"
+    },
+    {
+      "path": "scripts/audit_external_campaign.py",
+      "bytes": 11102,
+      "sha256": "EF566AC17FAC0E52D429FED0B94A79D0B85E3601C69C1F4B8038732E78040B55"
+    },
+    {
+      "path": "scripts/consolidate_external_validation.py",
+      "bytes": 19540,
+      "sha256": "87924665E3996A325E970C95887C8D3210C1D648547C24FF5F8A2AC19B225042"
+    },
+    {
+      "path": "data/dichasus_005x/spec.json",
+      "bytes": 2278,
+      "sha256": "B8AEF22CFFB746C800FB86EFEC08C895CE5263A6DC3F362104084D0A6246D972"
+    },
+    {
+      "path": "data/dichasus_015x/spec.json",
+      "bytes": 2508,
+      "sha256": "98F3573CFF1050B36E3B7C5FA0B2878501E2BC4840DF60D05787A95986AE0A46"
+    },
+    {
+      "path": "results/revision_a5/validation/full_dataset_audit_0152.json",
+      "bytes": 2192,
+      "sha256": "D4290CBA536CB8D75FDD1BC2CEF8391328A70D37C97795D722AF0883BAAF3E1F"
+    },
+    {
+      "path": "results/revision_a5/acquisition/acquisition_0152.json",
+      "bytes": 1972,
+      "sha256": "E95909E6BA65CC516B0B6BDD8B180D78AAAC75DC4EEF7E4C9724C5D6493A9331"
+    },
+    {
+      "path": "results/revision_a5/validation/full_dataset_audit_0153.json",
+      "bytes": 2658,
+      "sha256": "4511A4B2F86D5B8B6D2B50A9EC794C728C4530A5C73EAE2BF2C9399C7E382F9A"
+    },
+    {
+      "path": "results/revision_a5/acquisition/acquisition_0153.json",
+      "bytes": 2012,
+      "sha256": "2450757EFC60D1CE4283668F4ACB8B5F10FC7EE10798B2C67E1C8D94C6258F70"
+    },
+    {
+      "path": "results/revision_a5/validation/full_dataset_audit_0154.json",
+      "bytes": 2652,
+      "sha256": "8B010E2FF3812EA6B22D7A63F7AB189FD6EFE9D65C627D616031AEF6EB8A20B1"
+    },
+    {
+      "path": "results/revision_a5/acquisition/acquisition_0154.json",
+      "bytes": 2012,
+      "sha256": "9FD38ED37829CC691EDDC28E8960A9CC10216CE4A79079775BB4A35663013000"
+    },
+    {
+      "path": "results/revision_a5/validation/full_dataset_audit_0155.json",
+      "bytes": 2650,
+      "sha256": "6D9395083E2B033AE6AD04B3FB6310EB2CDEDD87483AB3ED0F231F2ECE550D60"
+    },
+    {
+      "path": "results/revision_a5/acquisition/acquisition_0155.json",
+      "bytes": 2012,
+      "sha256": "11E792D755321D30B5B1C4A65DB439D590CB44FFBE9AF398D29C166AE8D561FB"
+    },
+    {
+      "path": "results/revision_a5/validation/full_dataset_audit_0157.json",
+      "bytes": 2649,
+      "sha256": "E200D9B0A72520C06D4EBE27040D3A6EF5304A75E054F28A1BA64BCED041C3C5"
+    },
+    {
+      "path": "results/revision_a5/acquisition/acquisition_0157.json",
+      "bytes": 2012,
+      "sha256": "1CFBC29CCB90C5C1EFE23C4F2C9E68448BF513918E390E8FE317ABDC6E414441"
+    },
+    {
+      "path": "results/revision_a5/validation/full_dataset_audit_0158.json",
+      "bytes": 2651,
+      "sha256": "313FB5441FF5336F92B7CD5939D6CC2F72C691CDDD31FC94C086D8E5E4D541E0"
+    },
+    {
+      "path": "results/revision_a5/acquisition/acquisition_0158.json",
+      "bytes": 2012,
+      "sha256": "DBB6743860B68F6EBE220A536C0D505E74F0715B7D294F7F9DAEDC9B5C1D37F6"
+    },
+    {
+      "path": "results/revision_a2/assignments/test/reproduce_42.json",
+      "bytes": 5174,
+      "sha256": "BA9741873EEDCC9C794D64C117D5DED720C7D73E659829993ED3864DE3A4705C"
+    }
+  ],
+  "raw_external_files_rehashed_in_freeze": false,
+  "evaluator_implementation_reviewed": false,
+  "runtime_qualification_completed": false,
+  "model_loaded": false,
+  "model_inference_performed": false,
+  "training_performed": false,
+  "external_normalization_fitted": false,
+  "external_evaluation_authorized": false,
+  "next_gate": "implement and review evaluator; bind its fingerprint before any qualification inference; authorize full evaluation only after separate committed qualification evidence"
+}
