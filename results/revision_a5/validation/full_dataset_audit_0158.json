@@ -1,0 +1,78 @@
+{
+  "revision": "A5.4.5",
+  "status": "PASSED",
+  "dataset": "DICHASUS-015x",
+  "run": "0158",
+  "git_baseline": "d94dd835f35e49e071c979aa37097d77d7fc1eec",
+  "file": "data/dichasus_015x/dichasus-0158.tfrecords",
+  "file_bytes": 3448949067,
+  "file_sha256": "0A3B8DF48A518904F3B34E7AD7F42DD1AD4623D5BEC2A5C8E71E290EBC3B6F59",
+  "inventory_sha256": "857C2FB2F5CDE1FF3816BFD6A14DD2D197004FAF7009B58207F2FBD82FEC9646",
+  "normalization_sha256": "B0CD7750F470D78B4BEBF86E0BB622E17809B17051BDD4346740B2788C14A9CA",
+  "original_protocol_sha256": "15117C3C1DABF3BF93F0F589349A21E0C2D3A87AB6AF32703327448C403216E9",
+  "adapter_sha256": "D880B5DB2ED3FE370C58009F68AFCC172553431A86B494616BDD7B6E51F683EC",
+  "audit_script_sha256": "EF566AC17FAC0E52D429FED0B94A79D0B85E3601C69C1F4B8038732E78040B55",
+  "raw_records": 13131,
+  "preprocessed_records": 13131,
+  "record_count_verified": true,
+  "raw_tensor_shape": [
+    32,
+    1024,
+    2
+  ],
+  "raw_tensor_dtype": "float32",
+  "values_per_component": 430276608,
+  "invalid_shape_records": 0,
+  "nonfinite_records": 0,
+  "zero_energy_records": 0,
+  "invalid_preprocessing_records": 0,
+  "observed_frequencies": 51,
+  "requested_density": 0.05,
+  "actual_density": 0.0498046875,
+  "mask_base_seed": 42,
+  "ordered_binary_mask_sha256": "6FBD52C721F7D0AC908698FCEA71E2141C1592620BE936631CB3004703E6F094",
+  "raw_component_statistics": {
+    "real": {
+      "mean": 0.0033099907077247487,
+      "std": 2.587440583287091,
+      "min": -14.254444122314453,
+      "max": 15.53056812286377,
+      "values": 430276608
+    },
+    "imag": {
+      "mean": 0.003783605480163066,
+      "std": 2.584585029249652,
+      "min": -14.393588066101074,
+      "max": 15.437359809875488,
+      "values": 430276608
+    }
+  },
+  "raw_energy_statistics": {
+    "mean": 438270.4866810575,
+    "std": 203155.53369176158,
+    "min": 38139.57248664262,
+    "median": 412642.08014015853,
+    "max": 1353451.354330287,
+    "p05": 170387.66365240212,
+    "p95": 808237.8125985153
+  },
+  "raw_component_sums": [
+    1424211.5742313243,
+    1627996.9320147755
+  ],
+  "raw_component_squared_sums": [
+    2880641534.833861,
+    2874288225.7752934
+  ],
+  "raw_energy_sum": 5754929760.608966,
+  "raw_energy_squared_sum": 3064160742685907.0,
+  "statistics_std_ddof": 0,
+  "statistics_for_descriptive_analysis_only": true,
+  "available_storage_gib": 6.197055816650391,
+  "external_normalization_fitted": false,
+  "model_loaded": false,
+  "model_inference_performed": false,
+  "training_performed": false,
+  "tensorflow_version": "2.21.0",
+  "torch_version": "2.10.0+cu130"
+}
