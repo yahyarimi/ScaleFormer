@@ -1,0 +1,35 @@
+﻿{
+    "revision":  "A5.4.3.4",
+    "dataset":  "DICHASUS-015x",
+    "dataset_doi":  "10.18419/DARUS-2202",
+    "dataset_version":  "1.0",
+    "git_baseline":  "9c8452edbf848a695e3b1728231c0dd5eae419ae",
+    "acquisition_time_utc":  "2026-12-15T08:21:06.5444205Z",
+    "selection_reason":  "Complete six-run external campaign coverage without performance-based selection",
+    "specification":  {
+                          "filename":  "spec.json",
+                          "publisher_file_id":  68403,
+                          "bytes":  2508,
+                          "publisher_md5":  "3e2fd0b6efcd734335694d6aa5a0bb69",
+                          "sha256":  "98F3573CFF1050B36E3B7C5FA0B2878501E2BC4840DF60D05787A95986AE0A46",
+                          "integrity_status":  "PASSED"
+                      },
+    "measurement_file":  {
+                             "filename":  "dichasus-0157.tfrecords",
+                             "publisher_file_id":  68408,
+                             "source_url":  "https://darus.uni-stuttgart.de/api/access/datafile/68408",
+                             "local_path":  "data/dichasus_015x/dichasus-0157.tfrecords",
+                             "bytes":  3811415727,
+                             "publisher_md5":  "23784e763380f3386ab45fef3dde12a4",
+                             "verified_md5":  "23784e763380f3386ab45fef3dde12a4",
+                             "sha256":  "887534F10B6159DA1336C422F92A41750B1010E134AD499AE6AE48021FFF1955",
+                             "integrity_status":  "PASSED"
+                         },
+    "original_protocol_sha256":  "15117C3C1DABF3BF93F0F589349A21E0C2D3A87AB6AF32703327448C403216E9",
+    "original_normalization_sha256":  "B0CD7750F470D78B4BEBF86E0BB622E17809B17051BDD4346740B2788C14A9CA",
+    "sample_count_verified":  false,
+    "tensor_compatibility_verified":  false,
+    "model_inference_performed":  false,
+    "training_performed":  false,
+    "status":  "ACQUISITION_VERIFIED"
+}
