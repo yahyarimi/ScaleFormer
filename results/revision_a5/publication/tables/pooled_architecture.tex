@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Zero-shot external reconstruction on DICHASUS-015x (86,805 records, six runs).}
+\label{tab:a5_external_pooled}
+\begin{tabular}{lrr}
+\hline
+Method & Missing NMSE (dB) & Full NMSE (dB) \\
+\hline
+Interpolation & $-24.8565$ & $-25.0786$ \\
+CNN & $-24.8701 \pm 0.0488$ & $-25.0921 \pm 0.0488$ \\
+Transformer & $-26.4805 \pm 0.0580$ & $-26.7026 \pm 0.0580$ \\
+SCALE-Former & $\mathbf{-29.2838 \pm 0.0863}$ & $\mathbf{-29.5058 \pm 0.0863}$ \\
+\hline
+\end{tabular}
+\par\smallskip
+{\footnotesize Pooled energies are summed before dB conversion. Learned methods: mean $\pm$ sample SD across three training seeds; interpolation is deterministic. 51 of 1,024 subcarriers observed. Lower is better.}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Pooled missing-region NMSE gains of SCALE-Former over baselines.}
+\label{tab:a5_external_gains}
+\begin{tabular}{lrrr}
+\hline
+Baseline & Gain (dB) & Reduction (\%) & Wins \\
+\hline
+Interpolation & $4.4272 \pm 0.0863$ & 63.92 & 3/3 \\
+CNN & $4.4137 \pm 0.0495$ & 63.81 & 3/3 \\
+Transformer & $2.8032 \pm 0.1328$ & 47.56 & 3/3 \\
+\hline
+\end{tabular}
+\par\smallskip
+{\footnotesize Gain = baseline minus SCALE-Former, mean $\pm$ sample SD across three matched training seeds. Reduction transforms the mean dB gain into a geometric-mean linear NMSE ratio. Interpolation is reused for each seed. Wins are descriptive, not independent trials.}
+\end{table}

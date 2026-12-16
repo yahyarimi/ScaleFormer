@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Checkpoint-level pooled external reconstruction performance.}
+\label{tab:a5_external_checkpoints}
+\begin{tabular}{lrrr}
+\hline
+Method & Seed & Missing NMSE (dB) & Full NMSE (dB) \\
+\hline
+Interpolation & -- & $-24.8565$ & $-25.0786$ \\
+CNN & 7 & $-24.8332$ & $-25.0552$ \\
+CNN & 42 & $-24.8516$ & $-25.0736$ \\
+CNN & 123 & $-24.9255$ & $-25.1475$ \\
+Transformer & 7 & $-26.5380$ & $-26.7600$ \\
+Transformer & 42 & $-26.4816$ & $-26.7036$ \\
+Transformer & 123 & $-26.4220$ & $-26.6441$ \\
+SCALE-Former & 7 & $-29.2629$ & $-29.4849$ \\
+SCALE-Former & 42 & $-29.2098$ & $-29.4319$ \\
+SCALE-Former & 123 & $-29.3786$ & $-29.6007$ \\
+\hline
+\end{tabular}
+\par\smallskip
+{\footnotesize All checkpoints are frozen. Each score pools all six runs; the same 86,805 records are used for each configuration. Lower is better.}
+\end{table}
