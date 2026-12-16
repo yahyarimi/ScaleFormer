@@ -1,0 +1,168 @@
+{
+  "payload": {
+    "schema": "scaleformer_external_statistics_audit_v1",
+    "revision": "A5.8.5",
+    "status": "PASS",
+    "git_baseline": "928da19605ae9bbd0de03ac281980b25b4623a81",
+    "analysis_script_sha256": "BB04A91EA05D21F3BDE746C322A14EFB67D3219F8EEFC9EEACC5AF5F7DB5F1DB",
+    "protocol_sha256": "7870E9EE6A071343A72EE2186C1A5FA78639BD1615FAEC23C8B87A14CD5912CA",
+    "source_hashes": {
+      "results/revision_a2/assignments/test/reproduce_42.json": "BA9741873EEDCC9C794D64C117D5DED720C7D73E659829993ED3864DE3A4705C",
+      "results/revision_a5/analysis/01_pooled_campaign.json": "7CA86F804EFA511D4A15C4BCC1443201AEC46DB7C2EAC87BD4821DB2CC23D080",
+      "results/revision_a5/analysis/02_run_variability.json": "98E37C439CB03BB11A203D81110D97D2DE942CDD6B6C28222DBFCFBA19660703",
+      "results/revision_a5/analysis/03_paired_gains.json": "D51BDBF77ACEA60B8F7EA999D33576BD2A5D1E6D022ECCE97EC38345E6FF4C9A",
+      "results/revision_a5/analysis/04_domain_shift.json": "1B1A0CE83D803A8F26B63EF54F9E397467E96061348DEACCB1E0DC1CF8BC624B",
+      "results/revision_a5/evaluator_binding.json": "CAD225962AEF241BBE0179C491FE2B0EB7F92B5DA0A19637118D24109FE241E5",
+      "results/revision_a5/frozen_external_protocol.json": "7870E9EE6A071343A72EE2186C1A5FA78639BD1615FAEC23C8B87A14CD5912CA",
+      "results/revision_a5/full/0152.json": "12B441106F281A8217DF409C17A2DCB683C67D56DA399BEA3B65ED612FFF214C",
+      "results/revision_a5/full/0153.json": "530DA89900C5ED71544651D0D9D92783FA6A241F7055293439849B8B98684F4C",
+      "results/revision_a5/full/0154.json": "5B09FF873D281C4DD604C14809914DD3692EFEA5250C879BBF119EB7A2F77E8F",
+      "results/revision_a5/full/0155.json": "BE23D5C4685A7C271404D465EC3A27ED8D4B221E5DE1D65C6C13427AC5766188",
+      "results/revision_a5/full/0157.json": "6E1713E347A63100D9F29FB158CCD9613398426484F2EA724836DF374F847AF6",
+      "results/revision_a5/full/0158.json": "1D399F1D14D3204568F7F482A1862F6ADFAFDF24BFFED90D1865414614A77153",
+      "results/revision_a5/qualification/0152.json": "32377FF81B9B5D9CFE93FC5CC72212EC571BC3BD07BDB83B1652D9E4EB60575C",
+      "results/revision_a5/qualification/0153.json": "6896F663420681EA587644C0086C0E39ED9AB40320C7EFF9FC573208E4EE578D",
+      "results/revision_a5/qualification/0154.json": "B98DE36B771B6672CE10C09ABF10A070A5D40A2D139456F1C05B4F6A59FC3F1D",
+      "results/revision_a5/qualification/0155.json": "96141A5E6123237BD761A55C9EFDD2C82C6332D413B3FD3AF51A06CE36B5FEFF",
+      "results/revision_a5/qualification/0157.json": "07633739D264297BE5B44DDB9DA0F9188EC2B73D6415FC1EF70AD27677FF265C",
+      "results/revision_a5/qualification/0158.json": "CF5CFE87B1537502CE4A1670412A450C6194686C0AD3D4B3AC3AC8EEB32ADCF9",
+      "results/revision_a5/validation/evaluator_preflight.json": "B95D10CE1F48F659013608D10641DC794A701C91EF9789A8952807DC6407C905",
+      "scripts/analyze_external_domain_shift.py": "EE0A0AAF17458ECFA23720E90CAA0ED12BEA0DE31BADB15158EC3384115790D3",
+      "scripts/analyze_external_paired_gains.py": "3940C9F2E6AA33F826AC1897700117D70659DD031D999B838DDD025CE1874237",
+      "scripts/analyze_external_pooled.py": "1C1AFEA4EA0460526EBB2308D0B39A8E5E694613940E15D9CD55163FC695DD41",
+      "scripts/analyze_external_run_variability.py": "5B7980CDF833EE5B3715A46BA597BBAA8D92E23E4433B96E6AB20BACA4374907",
+      "scripts/evaluate_external_campaign.py": "59ED45A4586F864BFB3D0341CDFA25DA5CD6425F1745E3B018EFDD6DF5C14F25"
+    },
+    "source_payload_hashes": {
+      "results/revision_a5/qualification/0152.json": "41F68F8BB21316EF1D595FF04C1C002A3EC3F0558A5C6B0BAD9A9A22B5E94A03",
+      "results/revision_a5/qualification/0153.json": "7ECDFEFB78795614A8099AB5587376439648BD4C6762D1D04D21411B2C9574B9",
+      "results/revision_a5/qualification/0154.json": "31DEC541A5412FD6181E4A6A1E0A30CCF5ECE286B5137D1B7492FFB6FE69AE0B",
+      "results/revision_a5/qualification/0155.json": "01E04712B79CF0A016D49F47C302001D1D6E77C243EDD0EF48DC80C80B3266E9",
+      "results/revision_a5/qualification/0157.json": "3526F548660AA3126A29DB83F06A14FE620A86B0BDC1C677C59EBB25A54E532E",
+      "results/revision_a5/qualification/0158.json": "4DAF94DFB8B6B87BC10C993075C9E1B0CE0B84F3144C37996BF11BDD6FA52600",
+      "results/revision_a5/full/0152.json": "B06D497AF2C6E2341E4066C0501CCC3914B06A3EEB12DA4C3651D2931336F682",
+      "results/revision_a5/full/0153.json": "769B23EE68451B06D577FB3E1D774904BB71E6A994060E17ACA4C30B134D8095",
+      "results/revision_a5/full/0154.json": "BB4C3B77A0C52CEC6D7B357E1A651989DB70975809EE11919B4A9B08A464B16C",
+      "results/revision_a5/full/0155.json": "F0DAFEEDC64ADB94F0E08359CE237AF7F54D02E574D5A87CDBC025A335F12713",
+      "results/revision_a5/full/0157.json": "44B074FA46ACE107F1A3C2E9D753DA701D5E8E517F5B3D681A24A8FF1C9C78DC",
+      "results/revision_a5/full/0158.json": "1A7EB98452DFA5542E12691C304BC97913A05B8AAA2382608AB1178C833F6FD9",
+      "results/revision_a2/assignments/test/reproduce_42.json": "E1624D3E13BAA4B3B7E6C447EF0C6435CDA6283BB1A7ABF80CE083B9DA921A48",
+      "results/revision_a5/analysis/01_pooled_campaign.json": "0C97A73B969DCE3FE0D5E153BBD68157E046613BFD991C43E3AE99EA03184A59",
+      "results/revision_a5/analysis/02_run_variability.json": "EBD73C2B790C5EF4D70B0102AEEBE46472CF5525DF69597485F77F467C8ABFF0",
+      "results/revision_a5/analysis/03_paired_gains.json": "4A0314250ED506043CD3488D3D20986F886FF6105F4D16C590D3BE7BC314F98F",
+      "results/revision_a5/analysis/04_domain_shift.json": "9B3A85A7C659ED2B041FAD325AAF18954FFABB1C0E2899921C9332D354A00D8C"
+    },
+    "num_runs": 6,
+    "num_samples": 86805,
+    "normal_prediction_count": 868050,
+    "source_result_rows": 60,
+    "reference_records": 5001,
+    "qualification_runs_verified": 6,
+    "full_runs_verified": 6,
+    "analysis_reports_verified": 4,
+    "statistical_groups_verified": 18,
+    "statistical_rows_verified": 318,
+    "verified_groups": [
+      {
+        "revision": "A5.8.1",
+        "group": "pooled_rows",
+        "rows": 10
+      },
+      {
+        "revision": "A5.8.1",
+        "group": "architecture_summary",
+        "rows": 4
+      },
+      {
+        "revision": "A5.8.2",
+        "group": "per_run_checkpoint",
+        "rows": 60
+      },
+      {
+        "revision": "A5.8.2",
+        "group": "per_run_architecture",
+        "rows": 24
+      },
+      {
+        "revision": "A5.8.2",
+        "group": "across_run_checkpoint",
+        "rows": 10
+      },
+      {
+        "revision": "A5.8.2",
+        "group": "across_run_architecture",
+        "rows": 4
+      },
+      {
+        "revision": "A5.8.3",
+        "group": "per_run_pairs",
+        "rows": 54
+      },
+      {
+        "revision": "A5.8.3",
+        "group": "pooled_pairs",
+        "rows": 9
+      },
+      {
+        "revision": "A5.8.3",
+        "group": "per_run_baseline_summary",
+        "rows": 18
+      },
+      {
+        "revision": "A5.8.3",
+        "group": "across_run_seed_summary",
+        "rows": 9
+      },
+      {
+        "revision": "A5.8.3",
+        "group": "all_run_seed_summary",
+        "rows": 3
+      },
+      {
+        "revision": "A5.8.3",
+        "group": "pooled_baseline_summary",
+        "rows": 3
+      },
+      {
+        "revision": "A5.8.4",
+        "group": "pooled_checkpoint_shift",
+        "rows": 10
+      },
+      {
+        "revision": "A5.8.4",
+        "group": "pooled_architecture_shift",
+        "rows": 4
+      },
+      {
+        "revision": "A5.8.4",
+        "group": "per_run_checkpoint_shift",
+        "rows": 60
+      },
+      {
+        "revision": "A5.8.4",
+        "group": "per_run_architecture_shift",
+        "rows": 24
+      },
+      {
+        "revision": "A5.8.4",
+        "group": "pooled_gain_change",
+        "rows": 9
+      },
+      {
+        "revision": "A5.8.4",
+        "group": "pooled_gain_change_summary",
+        "rows": 3
+      }
+    ],
+    "synthetic_checks_passed": 10,
+    "independent_arithmetic": "Separate arithmetic implementation: sum physical energies, difference of logarithms, explicit sample SD, signed ratio transforms; no prior analysis functions imported. Frozen evaluator reused for input validation.",
+    "absolute_numeric_tolerance": 1e-09,
+    "relative_energy_tolerance": 1e-12,
+    "training_performed": false,
+    "inference_performed": false,
+    "external_normalization_fitted": false,
+    "raw_external_files_rehashed": false,
+    "interpretation": "descriptive cross-campaign results, not independent records or causal effect of LoS; shared mask sequences across runs; single external mask assignment; no significance claims from record or seed counts"
+  },
+  "payload_sha256": "770DF4FF97AFF41A31610A452595CF8AD5916A83FACAA53E4B3AEADF8A7EC651"
+}
