@@ -1,0 +1,11 @@
+01_pooled_architecture
+Energy-weighted pooled missing-region NMSE on six DICHASUS-015x runs (86,805 records). Learned methods show mean and sample SD across three frozen training seeds; interpolation is deterministic. Lower is better. 51 of 1,024 subcarriers observed.
+
+02_per_run_architecture
+Missing-region NMSE by external measurement run. Points show within-run means over training seeds 7, 42 and 123; error bars show sample SD across those seeds. Interpolation is deterministic. Run IDs are categorical, not a continuous time axis. Lower is better.
+
+03_pooled_paired_gains
+Energy-weighted pooled missing-region NMSE gains (baseline minus SCALE-Former) for three nominally matched training seeds. Open markers denote individual seed comparisons; diamonds with error bars show mean and sample SD. The deterministic interpolation score is reused for each seed. Positive is better; comparisons are descriptive, not independent trials.
+
+04_cross_campaign_shift
+Missing-region NMSE on the reproduced DICHASUS-0057 test reference (5,001 records, mask base seed 42) and pooled DICHASUS-015x external campaign (86,805 records). Means and sample SD are across three training seeds for learned methods; interpolation is deterministic. Campaigns contain different measurements; no matched-record or significance claim is made. Lower is better.
